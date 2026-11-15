@@ -3,6 +3,7 @@
 # Flow examples
 
 - [Play an announcement](#play-an-announcement)
+- [Play a sound before speech](#play-a-sound-before-speech)
 - [Translate a message](#translate-a-message)
 - [Search YouTube](#search-youtube)
 - [Combine translation and speech](#combine-translation-and-speech)
@@ -32,6 +33,23 @@ This pattern is based on the app author's [announcement tutorial](https://commun
 ### Play on a supported Homey speaker
 
 If your Homey supports its built-in speaker, [Music Url Converter's setup](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Getting-Started#before-you-start) explains its requirements. In the receiving Flow, connect the speech trigger's **Url** token to Music Url Converter's **Play URL** action, URL field. See its [audio URL example](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Examples#use-an-audio-url-from-another-app) and format limits. Test with short MP3 speech; the converter's action completion is not proof that all audio finished playing.
+
+## Play a sound before speech
+
+You can play a short chime before an announcement, then space out spoken messages. The author's [announcement tutorial](https://community.homey.app/t/43481) shows the idea, and the [Advanced Triggers discussion](https://community.homey.app/t/65651/163) shows a historical sequential example. These are ideas to adapt, not a built-in Google Services queue.
+
+**Before you start:** make the [announcement route](#play-an-announcement) work. Add a Universal Media Player device connected to a UPnP server, and put a short audio file on that server. For this test use your own two-second file, for example `chime.mp3`, and a speaker that can play its URL.
+
+1. In an Advanced Flow add Universal Media Player's **Play a UPnP file** action with output tokens. Select your `chime.mp3` in **File** and leave **Finish** off.
+2. Connect its successful output to your speaker's play-URL action, putting the action's **Url** token in the speaker's URL field. Universal Media Player returns **Url**, **Duration** and **Name**; it does not play the sound itself. The current Universal Media Player URL-trigger filter can fail to match, so use these direct action outputs rather than its trigger.
+3. After the speaker action, add a four-second delay before Google Services' **Start saying Text and finish** condition. Set Text to `Dinner is ready.` The separate Google **Url triggered** Flow from the first test delivers the speech to the same speaker.
+4. Run the Flow. You should hear the two-second chime, then the sentence. If the chime is clipped or speech overlaps, allow more time for your speaker to start and play it.
+
+Four seconds is a test value, not playback feedback. The first action finishing means that a URL was returned, not that the speaker played it. For accurate ordering, prefer completion feedback from your actual player if it provides it. A known file duration plus a conservative delay is only an estimate; check the returned **Duration** and your player's startup time.
+
+To try two spoken sentences, connect the successful output of one Google **Start saying Text and finish** condition to another with Text `Please come to the table.` Each condition starts the Google URL route and waits for the generated duration plus the device delay; it does not check the speaker. Test the spacing and adjust the device delay as needed. The separate **Finished** trigger has a filter limitation, so don't use it as proof of playback. Another speech request on the same Google device can replace the pending timer; independent Flows are not automatically queued. If you need a shared queue, arrange and test that separately.
+
+The historical forum example uses a Universal Media Player waiting condition before speech. Its trigger-based route has the filter limitation above, so first use the direct-output test instead; don't assume that historical condition will route your chime or report real speaker completion.
 
 ## Translate a message
 

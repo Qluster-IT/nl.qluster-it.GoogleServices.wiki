@@ -33,6 +33,8 @@ Cloud audio URLs use plain HTTP on your local network. Anyone who can reach the 
 
 “Get URL” conditions update the device URL and duration but do not trigger playback. “Start saying … and finish” conditions trigger the URL route and wait for the estimated duration plus delay. This is not player feedback. The Finished trigger's current listener checks an ID that the trigger does not supply, so don't depend on it firing. See [the announcement example](Flow-Examples#play-an-announcement).
 
+For a chime followed by speech, and for spacing out sentences, see [Play a sound before speech](Flow-Examples#play-a-sound-before-speech). Independent requests are not automatically queued.
+
 ## SSML example
 
 Google accepts supported [SSML](https://cloud.google.com/text-to-speech/docs/ssml), for example:

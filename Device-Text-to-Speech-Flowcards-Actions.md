@@ -1,0 +1,17 @@
+[Home](Home) / [Devices](Devices) / [Text-to-Speech](Device-Text-to-Speech) / [Flowcards](Device-Text-to-Speech-Flowcards)
+
+# Text-to-Speech: Actions
+
+| Card | Purpose |
+| --- | --- |
+| [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume-af) | Generates speech and triggers the URL Flow; also returns tokens. |
+| [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume) | Generates speech and triggers the URL Flow. |
+| [Start saying Text](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts) | Generates speech and triggers the URL Flow. |
+| [Start saying Text with volume gain Volume Gain](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-volume) | Generates speech and triggers the URL Flow. |
+| [Start saying Text speed Speed](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-speed) | Generates speech and triggers the URL Flow. |
+| [Start saying Text speed Speed pitch Pitch](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-speed-pitch) | Generates speech and triggers the URL Flow. |
+| [Start saying Text in Voice](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice) | Generates speech and triggers the URL Flow. |
+| [Start saying Text in Voice with volume gain Volume Gain](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-volume) | Generates speech and triggers the URL Flow. |
+| [Start saying Text in Voice speed Speed](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed) | Generates speech and triggers the URL Flow. |
+| [Start saying Text in Voice speed Speed pitch Pitch](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch) | Generates speech and triggers the URL Flow. |
+| [Start saying Text in Voice speed Speed pitch Pitch (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af) | Generates speech and triggers the URL Flow; also returns tokens. |

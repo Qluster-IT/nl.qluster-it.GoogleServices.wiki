@@ -1,0 +1,19 @@
+[Home](Home) / [Devices](Devices)
+
+# Text-to-Speech (Non-Cloud)
+
+![Text-to-Speech (Non-Cloud) device artwork](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/googletts.png)
+
+*Device artwork from Google Services.*
+
+This device creates a Google-hosted speech URL without a configured Google Cloud account. It still needs internet access and a separate player that can fetch and play the URL.
+
+## Setup and settings
+
+Add **Text-to-Speech (Non-Cloud)**. In the device's settings choose **Language**. Pairing uses Homey's language code if available, otherwise `en-GB`; the manifest default is `en-GB`. Available choices include English, Dutch, German, French, Spanish, Italian, Swedish and Norwegian variants shown in the selector.
+
+The normal and slow actions reject text over 200 characters, both before and after Better Logic Library text decoding. Keep messages short. A URL-trigger Flow or a token-returning action must pass **Url** to a compatible player's URL input. Unlike cloud speech the URL points to Google, not Homey's local speech server. Try the [announcement example](Flow-Examples#play-an-announcement).
+
+## Flow cards
+
+[Open Text-to-Speech (Non-Cloud) Flowcards](Device-Text-to-Speech-Non-Cloud-Flowcards) · [All cards](Flows) · [Examples](Flow-Examples) · [Troubleshooting](Troubleshooting)

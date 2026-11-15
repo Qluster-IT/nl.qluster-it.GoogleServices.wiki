@@ -1,0 +1,22 @@
+[Home](Home) / [Devices](Devices) / [Text-to-Speech](Device-Text-to-Speech) / [Flowcards](Device-Text-to-Speech-Flowcards) / [Conditions](Device-Text-to-Speech-Flowcards-Conditions)
+
+# Start saying Text speed Speed and finish
+
+Generates speech, triggers the URL Flow and waits for estimated completion.
+
+## Inputs
+
+- **Text** (`text`): The text to speak or search.
+- **Speed** (`speakingRate`): Speech speed from 0.25 to 4; 1 is normal.
+
+## Outputs and behavior
+
+No card output tokens. The condition succeeds after its operation; device values may be used by later cards.
+
+The URL trigger routes the audio; the condition waits for estimated duration plus delay, not confirmed playback. A later speech request on the same device replaces the timer.
+
+## Example
+
+Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, set Speed to `1`. Run the Flow. The URL route should play the sentence on the selected speaker.
+
+[Device setup](Device-Text-to-Speech) · [Conditions](Device-Text-to-Speech-Flowcards-Conditions) · [Troubleshooting](Troubleshooting)

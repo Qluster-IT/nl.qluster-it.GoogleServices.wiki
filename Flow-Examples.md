@@ -29,6 +29,10 @@ This pattern is based on the app author's [announcement tutorial](https://commun
 
 *Historical screenshot by the app author from the [Google Services topic](https://community.homey.app/t/43257): notice the green Url token passed to both outputs. Names, cards and layout may differ in current Homey; use the steps above for your own player.*
 
+### Play on a supported Homey speaker
+
+If your Homey supports its built-in speaker, [Music Url Converter's setup](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Getting-Started#before-you-start) explains its requirements. In the receiving Flow, connect the speech trigger's **Url** token to Music Url Converter's **Play URL** action, URL field. See its [audio URL example](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Examples#use-an-audio-url-from-another-app) and format limits. Test with short MP3 speech; the converter's action completion is not proof that all audio finished playing.
+
 ## Translate a message
 
 **Before you start:** configure Cloud Translation JSON and project, and add [Google Translate](Device-Google-Translate).

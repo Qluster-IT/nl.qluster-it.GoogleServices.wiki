@@ -14,6 +14,7 @@ Turn text into speech, translate text, or search for a YouTube video from Homey.
 | Play my first announcement | [Flow examples](Flow-Examples#play-an-announcement) |
 | Translate or search for a video | [Flow examples](Flow-Examples) |
 | Find a particular card | [Flow cards](Flows) |
+| Add a date or calculation to speech or translation | [BLL coding](BLL-Coding) |
 | Fix a problem | [Troubleshooting](Troubleshooting) |
 
 New here? Start with [Getting started](Getting-Started), then follow the device and example links. Treat every credential and generated speech URL as private.

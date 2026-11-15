@@ -73,4 +73,4 @@ Configure both cloud services and the announcement route above. In Advanced Flow
 
 ## Text expressions
 
-Speech actions and cloud speech conditions decode Better Logic Library expressions in Text. Translation actions also decode their text; the Translate condition and YouTube search currently pass their input directly. See the [Better Logic Library user discussion](https://community.homey.app/t/71876) for syntax and prerequisites; do not put secrets in expressions.
+Speech actions and cloud speech conditions decode Better Logic Library expressions in Text. Translation actions also decode their text; the Translate condition and YouTube search currently pass their input directly. See [BLL coding](BLL-Coding) for supported fields, syntax, a first test and troubleshooting; do not put secrets in expressions.

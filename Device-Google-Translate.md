@@ -16,6 +16,10 @@ The device stores the last input as **To translate** and the result as **Transla
 
 For a reproducible translation see [Flow examples](Flow-Examples#translate-a-message). Text sent to Google may be billed; don't send private information unless appropriate.
 
+![English to Dutch Translate action sends its Translation token to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow.svg)
+
+*Illustration: after pairing, verify the device with a short translation and inspect the output in a notification.*
+
 ## Flow cards
 
 [Open Google Translate Flowcards](Device-Google-Translate-Flowcards) · [All cards](Flows) · [Examples](Flow-Examples) · [Troubleshooting](Troubleshooting)

@@ -6,7 +6,7 @@ Generates speech and triggers the URL Flow; also returns tokens.
 
 ## Inputs
 
-- **Text** (`text`): The text to speak or search.
+- **Text** (`text`): The text to speak.
 - **Voice** (`voice`): Choose a voice from Google’s suggestions; it overrides the app default.
 - **Speed** (`speakingRate`): Speech speed from 0.25 to 4; 1 is normal.
 - **Pitch** (`pitch`): Pitch from −20 to 20 semitones.
@@ -14,14 +14,14 @@ Generates speech and triggers the URL Flow; also returns tokens.
 ## Outputs and behavior
 
 - **Url** (`url`): Audio URL to pass to a compatible player.
-- **Text** (`text`): Input text.
+- **Text** (`text`): The text after supported BLL expressions are evaluated.
 - **Duration** (`duration`): Audio duration in milliseconds, not confirmed playback.
 
 This action fires Url triggered. Connect its Url to a player or use the action token directly; avoid both routes to the same player.
-A zero pitch or gain falls back to the device setting in the current implementation; set the device value to zero too if needed.
+Zero pitch falls back to the device's pitch. Set the device pitch to zero if you want no adjustment.
 
 ## Example
 
-Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, select an English voice from the suggestions, set Speed to `1`, set Pitch to `0` and the device pitch to `0`. Run the Flow. The URL route should play the sentence on the selected speaker.
+Use Text `Dinner is ready.`, select an English voice, set Speed to `1` and set both the card and device pitch to `0`. In the [announcement example](Flow-Examples#play-an-announcement), pass this action's **Url** to the speaker's URL field.
 
 [Device setup](Device-Text-to-Speech) · [Actions](Device-Text-to-Speech-Flowcards-Actions) · [Troubleshooting](Troubleshooting)

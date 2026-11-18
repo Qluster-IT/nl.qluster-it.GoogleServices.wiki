@@ -8,6 +8,10 @@ must play both the chime and the speech.
 
 ## Set up and test
 
+![UPnP file's Url plays first, then a short delay separates it from speech playback](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime.svg)
+
+*Illustration: the media app supplies the first Url and Google Services supplies the second.*
+
 1. Add a [UPnP Player](https://github.com/Qluster-IT/nl.qluster-it.UniversalMediaPlayer/wiki/Getting-Started)
    and verify one short known-good sound.
 2. Make [Google's announcement route](Flow-Examples#play-an-announcement) work.

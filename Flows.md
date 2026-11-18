@@ -2,7 +2,24 @@
 
 # Flow cards
 
-Cards belong to devices; there are no separate app-only card groups. Choose the device instance in Homey. Some cards look alike but differ in their inputs or output tokens. “With tokens” below identifies the Advanced Flow variant.
+Use the Google Services app condition to check a fresh Maps estimate without a device. For the other cards, select the device in Homey. Some cards look alike but differ in their inputs or output tokens. “With tokens” below identifies the version that supplies outputs in Advanced Flow.
+
+- [App flowcards](#app-flowcards)
+- [Text-to-Speech](#text-to-speech)
+- [Text-to-Speech (Non-Cloud)](#text-to-speech-non-cloud)
+- [Google Translate](#google-translate)
+- [YouTube](#youtube)
+- [Maps](#maps)
+
+## App flowcards
+
+### Conditions
+
+[App conditions](Flows-Conditions)
+
+| Card | Purpose |
+| --- | --- |
+| [A new route estimate takes longer than a limit](Flows-Conditions-maps-trip-takes-longer) | Compare a fresh Maps estimate to a threshold, without updating a device. |
 
 ## Device flowcards
 
@@ -67,8 +84,8 @@ Cards belong to devices; there are no separate app-only card groups. Choose the 
 | --- | --- |
 | [Start saying Text](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts) | Generates a speech URL and triggers the URL Flow. |
 | [Start saying Text slow speed](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-slow) | Generates a slow speech URL and triggers the URL Flow. |
-| [Start saying Text (with tokens)](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-af) | Generates a speech URL and returns tokens. |
-| [Start saying Text slow speed (with tokens)](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-slow-af) | Generates a slow speech URL and returns tokens. |
+| [Start saying Text (with tokens)](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-af) | Triggers the URL Flow and returns tokens. |
+| [Start saying Text slow speed (with tokens)](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-slow-af) | Triggers the URL Flow and returns tokens for slow speech. |
 
 ### Google Translate
 
@@ -102,10 +119,38 @@ Cards belong to devices; there are no separate app-only card groups. Choose the 
 | Card | Purpose |
 | --- | --- |
 | [Search Text](Device-YouTube-Flowcards-Actions-youtube-search) | Finds the first matching video and triggers the result Flow. |
-| [Search Text (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af) | Finds the first matching video and returns its details. |
+| [Search Text (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af) | Triggers the result Flow and returns the video's details. |
+
+### Maps
+
+[Maps Flowcards](Device-Maps-Flowcards)
+
+#### Triggers
+
+| Card | Purpose |
+| --- | --- |
+| [Saved route refreshed](Device-Maps-Flowcards-Triggers-maps-route-updated) | Use the current estimate after a successful refresh. |
+| [Travel time changed](Device-Maps-Flowcards-Triggers-maps-travel-time-changed) | Compare two successful refreshes when the displayed minutes change. |
+| [Saved route refresh failed](Device-Maps-Flowcards-Triggers-maps-refresh-failed) | Handle a failed saved-route refresh. |
+
+#### Conditions
+
+| Card | Purpose |
+| --- | --- |
+| [Saved route results are available](Device-Maps-Flowcards-Conditions-maps-route-available) | Check whether the device has a numeric reading. |
+| [Travel time exceeds a limit](Device-Maps-Flowcards-Conditions-maps-travel-time-above) | Compare the stored estimate without a new Google request. |
+
+#### Actions
+
+| Card | Purpose |
+| --- | --- |
+| [Refresh saved Google Maps route](Device-Maps-Flowcards-Actions-maps-refresh-route) | Refresh the selected device and fire its result trigger. |
+| [Calculate a one-off Google Maps route](Device-Maps-Flowcards-Actions-maps-calculate-route) | Return a fresh estimate without changing the selected device. |
 
 ## Related guides
 
 - [Reproducible Flow examples](Flow-Examples)
+- [Maps examples](Maps-Examples)
+- [BLL coding](BLL-Coding)
 - [Cloud setup and billing](Getting-Started#google-cloud-setup)
 - [Troubleshooting](Troubleshooting)

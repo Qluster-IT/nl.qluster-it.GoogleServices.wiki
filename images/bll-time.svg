@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="155" viewBox="0 0 360 155" role="img" aria-labelledby="title">
+  <title id="title">Illustration: BLL evaluates the clock time before speech</title>
+  <rect width="360" height="155" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="33" font-size="21" font-weight="700">Speak the current time</text>
+    <text x="20" y="69" font-size="16">1. Evaluate the expression in Text.</text>
+    <text x="20" y="101" font-size="16">2. Generate “The time is 14:30.”</text>
+    <text x="20" y="133" font-size="16">3. Pass Url to the player as before.</text>
+  </g>
+</svg>

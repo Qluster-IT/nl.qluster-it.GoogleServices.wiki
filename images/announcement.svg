@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="190" viewBox="0 0 360 190" role="img" aria-labelledby="title">
+  <title id="title">Illustration: cloud speech token to the speaker URL field</title>
+  <rect width="360" height="190" rx="16" fill="#f3f7ff"/>
+  <rect x="16" y="53" width="328" height="48" rx="10" fill="#d9eaff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642" text-anchor="middle">
+    <text x="180" y="33" font-size="21" font-weight="700">Play an announcement</text>
+    <text x="180" y="82" font-size="16">Start → cloud Start TTS (with tokens)</text>
+    <text x="180" y="128" font-size="17" font-weight="700">↓ Url token</text>
+    <text x="180" y="160" font-size="16">Speaker's play action: URL argument</text>
+  </g>
+</svg>

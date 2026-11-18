@@ -31,11 +31,15 @@ Card inputs override the corresponding settings when provided, but the implement
 
 Cloud audio URLs use plain HTTP on your local network. Anyone who can reach the URL can listen while it remains cached; don't expose the port to the internet or use sensitive announcements on untrusted networks. Homey keeps up to 100 recently used recordings in memory; old URLs stop working after eviction or app restart. Matching requests can reuse audio. The duration token is milliseconds and is an estimate based on the generated file, not a confirmation from the speaker. New speech on the same device replaces its pending completion timer.
 
-“Get URL” conditions update the device URL and duration but do not trigger playback. “Start saying … and finish” conditions trigger the URL route and wait for the estimated duration plus delay. This is not player feedback. The Finished trigger's current listener checks an ID that the trigger does not supply, so don't depend on it firing. See [the announcement example](Flow-Examples#play-an-announcement).
+“Get URL” conditions update the device URL and duration but do not trigger playback. “Start saying … and finish” conditions trigger the URL route and wait for the estimated duration plus delay. This is not player feedback. A new request on the same device can end the earlier wait early. The **Finished** trigger's current listener checks an ID that the trigger does not supply, so don't depend on it firing. If your device is missing its URL or duration readings, try **Repair**. See [the announcement example](Flow-Examples#play-an-announcement).
 
 For a chime followed by speech, and for spacing out sentences, see [Play a sound before speech](Flow-Examples#play-a-sound-before-speech). Independent requests are not automatically queued.
 
 ## SSML example
+
+![Supported speech markup shows a one-second pause between two sentences](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/ssml.svg)
+
+*Illustration: the pause comes from the markup in the speech Text field, not a Flow delay.*
 
 Google accepts supported [SSML](https://cloud.google.com/text-to-speech/docs/ssml), for example:
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" viewBox="0 0 360 180" role="img" aria-labelledby="title">
+  <title id="title">Illustration: save and check settings</title>
+  <rect width="360" height="180" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="34" font-size="21" font-weight="700">Save and check</text>
+    <g font-size="17"><text x="20" y="72">1. Enter your service's credential.</text><text x="20" y="107">2. Select <tspan font-weight="700">Save settings</tspan>.</text><text x="20" y="142">3. Try a short request.</text></g>
+  </g>
+</svg>

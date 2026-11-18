@@ -2,28 +2,32 @@
 
 # App settings
 
-Open **Apps → Google Services → Settings** in Homey. These fields are app-wide, not individual device settings. Enter the values for the services you use and select **Save**.
+In Homey, open **Apps → Google Services → Settings**. These settings apply to the whole app. Device settings such as speech speed and saved route endpoints are under [Devices](Devices).
+
+![App settings steps: enter the needed credential, save settings, check the service with a short test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings.svg)
+
+*Illustration: save the credential first, then test the service. Cloud speech also needs a voice selected and saved.*
 
 ## Google Cloud Service Account JSON
 
-Paste the **entire JSON key file** for your own service account, not its filename or project ID. It is used by cloud speech and translation. Keep it secret; never put it in a Flow, screenshot, issue or Wiki. An empty field removes cloud credentials. Follow [Getting started](Getting-Started#google-cloud-setup) to create it.
+For cloud speech and translation, paste the **entire JSON key file**, not its filename or project ID. The field starts empty. Leave it empty if you do not use these features. Clearing it and saving removes the configured credentials. Keep the key private. [Create a service account and key](Getting-Started#google-cloud-setup).
 
 ## Google Cloud Default Voice
 
-After saving valid JSON, wait for the voice list to load, choose a voice and save again. The list is obtained from Google and cached for up to ten minutes. Searchable voice arguments on some cards can override this default. The current settings code saves a voice only when its list position is greater than the first; if selecting the first entry does not stick, select another and save. If the list is empty, check credentials, enabled API, billing and Homey notifications.
+The field is labeled **Default Cloud voice**. It starts at **No default voice**. Save valid JSON, wait for the voice list, select a voice, then select **Save settings** again. The app caches the list for up to ten minutes. Some speech cards let you pick a different voice for that run. If the list fails to load, see [voice troubleshooting](Troubleshooting#voice-list-is-empty-or-voice-does-not-stick).
 
 ## Google Cloud Project (for Translate)
 
-Enter the exact, case-sensitive **project ID**, not a display name or project number. Example placeholder: `YOUR_PROJECT_ID`. Translation sends requests to that project.
+In **Google Cloud project ID (Translate only)**, enter the exact project ID, not its display name or project number. It starts empty. This value and the service-account JSON must both be configured to translate.
 
 ## Google API Key (for YouTube)
 
-Enter your own API key for a project with YouTube Data API v3 enabled. This is separate from the service-account JSON. Keep it private.
+In **YouTube API key**, enter the key for a project with **YouTube Data API v3** enabled. It starts empty. This field is separate from the cloud JSON and the Maps key.
 
 ## Google API Key (for Maps)
 
-The settings screen also displays this field. It is not needed by the supported speech, translation or YouTube devices. Leave it empty unless you independently need it.
+In **Google Maps**, enter a dedicated **Maps API key** (empty by default). **Enable route images** and **Enable traffic colors on route images** start on. Follow [Google Maps setup](App-Settings-Maps) to choose which APIs and options you need, understand costs, and test the key.
 
 ## Save and check
 
-The screen reports “Saved” and refreshes the voice list shortly afterwards. Verify the actual result by reopening settings and running a small [example](Flow-Examples); a saved message alone does not prove a Google request will work. When rotating credentials, update the field and verify each service again. See [Troubleshooting](Troubleshooting).
+Select **Save settings**. **Settings saved.** confirms that Homey stored your changes, not that Google accepted a request. If one field cannot be saved, earlier changes may already be saved; read the message and retry. After saving or rotating a credential, try the relevant [first Flow](Flow-Examples) or [Maps example](Maps-Examples). Don't share keys, device locations or generated speech URLs when reporting a problem.

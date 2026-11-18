@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="155" viewBox="0 0 360 155" role="img" aria-labelledby="title">
+  <title id="title">Illustration: resolve the expression, then translate the sentence</title>
+  <rect width="360" height="155" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="33" font-size="21" font-weight="700">Translate dynamic text</text>
+    <text x="20" y="69" font-size="16">1. BLL evaluates the expression in Text.</text>
+    <text x="20" y="101" font-size="16">2. Google translates the sentence.</text>
+    <text x="20" y="133" font-size="16">3. Use the Translation output.</text>
+  </g>
+</svg>

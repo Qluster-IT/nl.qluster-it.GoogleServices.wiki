@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="195" viewBox="0 0 360 195" role="img" aria-labelledby="title">
+  <title id="title">Illustration: one-off route action and notification tokens</title>
+  <rect width="360" height="195" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642" text-anchor="middle">
+    <text x="180" y="33" font-size="21" font-weight="700">Look up a route once</text>
+    <text x="180" y="70" font-size="16">Start → one-off route action</text>
+    <text x="180" y="107" font-size="16" font-weight="700">Travel time (min) + Distance (km)</text>
+    <text x="180" y="132" font-size="20">↓</text>
+    <text x="180" y="157" font-size="16">Notification message</text>
+    <text x="180" y="180" font-size="14">Error path: a separate failure message</text>
+  </g>
+</svg>

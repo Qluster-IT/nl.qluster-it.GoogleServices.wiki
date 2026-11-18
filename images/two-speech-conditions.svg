@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="178" viewBox="0 0 360 178" role="img" aria-labelledby="title">
+  <title id="title">Illustration: chain two speech conditions</title>
+  <rect width="360" height="178" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="34" font-size="21" font-weight="700">Say two messages in order</text>
+    <text x="20" y="70" font-size="16">1. Say “Dinner is ready.” and wait.</text>
+    <text x="20" y="103" font-size="16">2. True → say “Please come to the table.”</text>
+    <path d="M20 121H340" stroke="#bfd1ec"/>
+    <text x="20" y="150" font-size="16">Separate Flow: Url triggered → player</text>
+  </g>
+</svg>

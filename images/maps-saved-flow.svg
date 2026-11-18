@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="202" viewBox="0 0 360 202" role="img" aria-labelledby="title">
+  <title id="title">Illustration: refresh action and separate result trigger</title>
+  <rect width="360" height="202" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="34" font-size="21" font-weight="700">Check a saved trip</text>
+    <text x="20" y="72" font-size="16">Start → Refresh saved route action</text>
+    <text x="20" y="94" font-size="14">Or press Refresh route on the device.</text>
+    <path d="M20 112H340" stroke="#bfd1ec"/>
+    <text x="20" y="140" font-size="16" font-weight="700">Saved route refreshed trigger</text>
+    <text x="20" y="173" font-size="16">Travel time (min) → notification</text>
+  </g>
+</svg>

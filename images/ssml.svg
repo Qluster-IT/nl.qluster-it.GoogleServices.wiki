@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="139" viewBox="0 0 360 139" role="img" aria-labelledby="title">
+  <title id="title">Illustration: a one-second break inside speech markup</title>
+  <rect width="360" height="139" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642">
+    <text x="20" y="33" font-size="21" font-weight="700">Pause between sentences</text>
+    <text x="20" y="72" font-size="16">“Hello.” → 1 second → “Dinner is ready.”</text>
+    <text x="20" y="110" font-size="15" font-family="monospace">&lt;break time="1s"/&gt;</text>
+  </g>
+</svg>

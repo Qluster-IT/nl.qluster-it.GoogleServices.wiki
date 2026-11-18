@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="164" viewBox="0 0 360 164" role="img" aria-labelledby="title">
+  <title id="title">Illustration: send Non-Cloud speech audio to the player</title>
+  <rect width="360" height="164" rx="16" fill="#f3f7ff"/>
+  <g font-family="system-ui, sans-serif" fill="#132642" text-anchor="middle">
+    <text x="180" y="34" font-size="21" font-weight="700">Play Non-Cloud speech</text>
+    <text x="180" y="70" font-size="16">Start TTS (with tokens) · 200 chars max</text>
+    <text x="180" y="105" font-size="17" font-weight="700">↓ Url token</text>
+    <text x="180" y="138" font-size="16">Player fetches the audio from Google</text>
+  </g>
+</svg>

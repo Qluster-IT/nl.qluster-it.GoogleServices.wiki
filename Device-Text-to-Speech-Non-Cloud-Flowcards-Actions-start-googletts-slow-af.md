@@ -6,14 +6,14 @@ Generates a slow speech URL and returns tokens.
 
 ## Inputs
 
-- **Text** (`text`): The text to speak or search.
+- **Text** (`text`): The text to speak slowly.
 
 ## Outputs and behavior
 
 - **Url** (`url`): Audio URL to pass to a compatible player.
-- **Text** (`text`): Input text.
+- **Text** (`text`): The text after any supported BLL expressions are evaluated.
 
-Text is limited to 200 characters before and after expression decoding. The generated URL points to Google; a compatible player must fetch it.
+Text is limited to 200 characters before and after expression decoding. The generated URL points to Google; a compatible player must fetch it. This action also fires **Url triggered**; use only one path per player.
 
 ## Example
 

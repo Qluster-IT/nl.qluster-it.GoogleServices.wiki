@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting started](Getting-Started)
 - [App settings](App-Settings)
+    - [Google Maps setup](App-Settings-Maps)
 - [Devices](Devices)
     - [Text-to-Speech](Device-Text-to-Speech)
         - [Flowcards](Device-Text-to-Speech-Flowcards)
@@ -12,8 +13,12 @@
         - [Flowcards](Device-Google-Translate-Flowcards)
     - [YouTube](Device-YouTube)
         - [Flowcards](Device-YouTube-Flowcards)
+    - [Maps](Device-Maps)
+        - [Flowcards](Device-Maps-Flowcards)
 - [Flows](Flows)
+    - [Conditions](Flows-Conditions)
 - [Examples](Flow-Examples)
+    - [Maps examples](Maps-Examples)
 - [Troubleshooting](Troubleshooting)
 
 ## Integrations

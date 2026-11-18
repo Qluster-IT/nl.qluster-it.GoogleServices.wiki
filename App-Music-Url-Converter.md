@@ -8,11 +8,15 @@ speaker command.
 
 ## Set up and test
 
-1. Make [a plain announcement](Flow-Examples#play-an-announcement) work.
-2. Install Music Url Converter and follow
+![Speech Url token goes to Music Url Converter Play URL](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker.svg)
+
+*Illustration: pass the generated Url token as the converter's URL argument.*
+
+1. Set up [cloud speech](Device-Text-to-Speech) and a default voice.
+2. On a Homey with supported built-in playback, install Music Url Converter and follow
    [its first-sound setup](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Getting-Started#play-your-first-sound).
 3. Follow [Play on a supported Homey speaker](Flow-Examples#play-on-a-supported-homey-speaker).
-4. Connect the speech trigger's **Url** token to **Play URL**'s URL field.
+4. Connect the speech action's **Url** token (or the trigger's **Url** in a regular Flow) to **Play URL**'s URL field.
    Test with a short sentence.
 
 The converter needs the local speaker feature and a supported audio response.

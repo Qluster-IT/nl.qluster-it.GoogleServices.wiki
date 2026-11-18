@@ -12,7 +12,7 @@ Translates using selected or device-default languages and returns tokens.
 
 ## Outputs and behavior
 
-- **Text to translate** (`text`): Input text.
+- **Text to translate** (`text`): Input after supported BLL expressions are evaluated.
 - **Translation** (`translation`): Translated text.
 - **Source language** (`sourcelanguagecode`): Source language code used.
 - **Target langauge** (`targetlanguagecode`): Target language code used.

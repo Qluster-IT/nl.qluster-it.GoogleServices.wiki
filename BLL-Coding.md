@@ -30,8 +30,6 @@ Use ordinary values in those inputs.
 
 ![Google Services Flow card example: Speak the current time](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-time-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 1. Open the speech action in your working announcement Flow.
 2. Replace its **Text** with:
 
@@ -54,8 +52,6 @@ expression evaluation. Keep test messages short.
 ## Translate dynamic text
 
 ![Google Services Flow card example: Translate dynamic text](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-translate-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Use an action from [Google Translate Flowcards](Device-Google-Translate-Flowcards),
 not its Translate condition. A supported Text input can contain:

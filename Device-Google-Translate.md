@@ -18,8 +18,6 @@ For a reproducible translation see [Flow examples](Flow-Examples#translate-a-mes
 
 ![Google Services Flow card example: Device settings and results](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 ## Flow cards
 
 [Open Google Translate Flowcards](Device-Google-Translate-Flowcards) · [All cards](Flows) · [Examples](Flow-Examples) · [Troubleshooting](Troubleshooting)

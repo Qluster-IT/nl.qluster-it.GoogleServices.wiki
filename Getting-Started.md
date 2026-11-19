@@ -16,7 +16,7 @@ Install [Google Services](https://homey.app/a/nl.qluster-it.GoogleServices/) on 
 
 ![The actual Cloud credential fields in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/setup-credentials-browser.png)
 
-*The actual Cloud credential fields in Google Services. Credentials were cleared from this view for privacy; nothing was saved.*
+*The actual Cloud credential fields in Google Services. Credentials were cleared from this view for privacy.*
 
 These are separate requirements. A Homey account is not a Google Cloud account. A service-account JSON is not a YouTube API key; configuring one does not configure the other. Non-Cloud speech does not require the cloud JSON. You still need internet access for these services.
 

@@ -6,8 +6,6 @@ In Homey, open **Apps → Google Services → Settings**. These settings apply t
 
 ![The actual Save settings button in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings-browser.png)
 
-*The actual Save settings button in Google Services. It was not pressed for this screenshot.*
-
 ## Google Cloud Service Account JSON
 
 For cloud speech and translation, paste the **entire JSON key file**, not its filename or project ID. The field starts empty. Leave it empty if you do not use these features. Clearing it and saving removes the configured credentials. Keep the key private. [Create a service account and key](Getting-Started#google-cloud-setup).

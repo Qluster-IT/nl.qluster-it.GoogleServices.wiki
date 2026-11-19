@@ -12,8 +12,6 @@ Start with [Google Maps setup](App-Settings-Maps). These examples use public loc
 
 ![Google Services Flow card example: Look up a route once](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-one-off-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 1. [Add a Maps device](Device-Maps#add-a-saved-route) if you don't already have one. Connect **Start** to its **Calculate a one-off Google Maps route** action. It ignores the saved trip.
 2. Set **From** to `52.3780, 4.9008` and **To** to `52.3600, 4.8852` (public coordinates in Amsterdam). Choose the typed entry for each. Set **Mode** to **Foot**.
 3. Connect the action's success path to a Homey notification action. In its message, insert **Travel time (min)** followed by ` min, ` and **Distance (km)** followed by ` km`. Optionally add **Open in Google Maps** if you want to open directions.
@@ -25,8 +23,6 @@ Expect a time and distance, not fixed numbers. If you get the error, try a publi
 
 ![Google Services Flow card example: Compare a fresh estimate](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-limit-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 1. Add **Google Services → A new route estimate takes longer than a limit** (the app condition). Use the same coordinates and **Foot** mode as above. Set **Minutes** to `20`. Connect a manual **Start** to the condition.
 2. Connect the true path to a notification with `The walk is estimated to take more than 20 minutes.` Connect the false path to `The walk is estimated to take 20 minutes or less.`
 3. Use the error path for `Could not estimate the walk.` Save and run. Expect one message for the path taken.
@@ -36,8 +32,6 @@ The condition compares the unrounded estimate and does not output the calculated
 ## Check a saved trip
 
 ![Google Services Flow card example: Check a saved trip](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-saved-flow-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. [Add a Maps device](Device-Maps#add-a-saved-route). For a practice route, use the public coordinates above with **Walking** and leave **Show route image** off.
 2. In an Advanced Flow, connect a manual **Start** to the device's **Refresh saved Google Maps route**. For error handling, connect the action's error exit to a notification such as `Saved trip refresh failed. Check the Maps device.`

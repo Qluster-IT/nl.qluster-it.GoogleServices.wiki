@@ -10,8 +10,6 @@ must play both the chime and the speech.
 
 ![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 1. Add a [UPnP Player](https://github.com/Qluster-IT/nl.qluster-it.UniversalMediaPlayer/wiki/Getting-Started)
    and verify one short known-good sound.
 2. Make [Google's announcement route](Flow-Examples#play-an-announcement) work.

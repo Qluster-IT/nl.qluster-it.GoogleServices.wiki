@@ -10,8 +10,6 @@ speaker command.
 
 ![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 1. Set up [cloud speech](Device-Text-to-Speech) and a default voice.
 2. On a Homey with supported built-in playback, install Music Url Converter and follow
    [its first-sound setup](https://github.com/Qluster-IT/nl.qluster-it.MusicUrlConverter/wiki/Getting-Started#play-your-first-sound).

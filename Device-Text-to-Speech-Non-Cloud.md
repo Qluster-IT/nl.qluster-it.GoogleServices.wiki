@@ -16,8 +16,6 @@ The normal and slow actions reject text over 200 characters, both before and aft
 
 ![Google Services Flow card example: Setup and settings](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/non-cloud-announcement-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 ## Flow cards
 
 [Open Text-to-Speech (Non-Cloud) Flowcards](Device-Text-to-Speech-Non-Cloud-Flowcards) · [All cards](Flows) · [Examples](Flow-Examples) · [Troubleshooting](Troubleshooting)

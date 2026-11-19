@@ -6,7 +6,7 @@ You need a Google Cloud project linked to an active billing account and a dedica
 
 ![The actual Google Maps settings and API requirements](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-api-choices-browser.png)
 
-*The actual Google Maps settings and API requirements. Credential fields were cleared from this view for privacy; the changes were not saved.*
+*The actual Google Maps settings and API requirements. Credential fields were cleared from this view for privacy.*
 
 ## Set up the key
 

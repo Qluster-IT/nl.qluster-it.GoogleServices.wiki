@@ -14,8 +14,6 @@ Enable YouTube Data API v3 and configure a suitable key in [App settings](App-Se
 
 ![Google Services Flow card example: Setup and behavior](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 ## Flow cards
 
 [Open YouTube Flowcards](Device-YouTube-Flowcards) · [All cards](Flows) · [Examples](Flow-Examples) · [Troubleshooting](Troubleshooting)

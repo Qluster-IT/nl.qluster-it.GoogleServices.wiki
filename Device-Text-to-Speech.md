@@ -39,8 +39,6 @@ For a chime followed by speech, and for spacing out sentences, see [Play a sound
 
 ![Google Services Flow card example: SSML example](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/ssml-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 Google accepts supported [SSML](https://cloud.google.com/text-to-speech/docs/ssml), for example:
 
 ```xml

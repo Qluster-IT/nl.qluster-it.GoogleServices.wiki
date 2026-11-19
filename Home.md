@@ -4,8 +4,6 @@ Turn text into speech, translate a message, find a YouTube video, or check a tri
 
 ![Google Services Flow card example: Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/service-overview-browser.png)
 
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
-
 [Install the app](https://homey.app/a/nl.qluster-it.GoogleServices/) · [Community topic](https://community.homey.app/t/43257) · [Report an issue](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/issues)
 
 ## I want to...

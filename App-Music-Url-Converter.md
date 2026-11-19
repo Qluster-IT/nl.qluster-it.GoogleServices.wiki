@@ -8,9 +8,9 @@ speaker command.
 
 ## Set up and test
 
-![Speech Url token goes to Music Url Converter Play URL](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker.svg)
+![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker-browser.png)
 
-*Illustration: pass the generated Url token as the converter's URL argument.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Set up [cloud speech](Device-Text-to-Speech) and a default voice.
 2. On a Homey with supported built-in playback, install Music Url Converter and follow

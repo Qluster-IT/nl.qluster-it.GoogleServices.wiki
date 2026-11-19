@@ -2,9 +2,9 @@
 
 Turn text into speech, translate a message, find a YouTube video, or check a trip with Google Maps. This guide covers Google Services 2.1.1 on Homey Pro. The speech devices create an audio URL; a compatible player plays it.
 
-![Four Google Services tasks and the result each supplies to Homey](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/service-overview.svg)
+![Google Services Flow card example: Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/service-overview-browser.png)
 
-*Illustration: each service returns a different kind of result. Start with the one you need.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 [Install the app](https://homey.app/a/nl.qluster-it.GoogleServices/) · [Community topic](https://community.homey.app/t/43257) · [Report an issue](https://github.com/Qluster-IT/nl.qluster-it.GoogleServices/issues)
 

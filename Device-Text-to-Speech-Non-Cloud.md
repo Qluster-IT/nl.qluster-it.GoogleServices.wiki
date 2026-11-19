@@ -14,9 +14,9 @@ Add **Text-to-Speech (Non-Cloud)**. In the device's settings choose **Language**
 
 The normal and slow actions reject text over 200 characters, both before and after Better Logic Library text decoding. Keep messages short. A URL-trigger Flow or a token-returning action must pass **Url** to a compatible player's URL input. The token actions also fire the trigger; do not connect both paths to the same player. Unlike cloud speech the URL points to Google, not Homey's local speech server. Try the [announcement example](Flow-Examples#play-an-announcement).
 
-![Non-Cloud Start TTS passes a Google-hosted audio URL to the player without a Google Cloud key](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/non-cloud-announcement.svg)
+![Google Services Flow card example: Setup and settings](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/non-cloud-announcement-browser.png)
 
-*Illustration: choose the Non-Cloud device and send its Url to an internet-connected player.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Flow cards
 

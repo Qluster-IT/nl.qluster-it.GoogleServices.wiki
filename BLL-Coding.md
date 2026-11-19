@@ -28,9 +28,9 @@ Use ordinary values in those inputs.
 
 ## Speak the current time
 
-![The date expression in speech Text is evaluated before generating the audio URL](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-time.svg)
+![Google Services Flow card example: Speak the current time](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-time-browser.png)
 
-*Illustration: in a working speech Flow only the Text changes; the Url still goes to your player.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Open the speech action in your working announcement Flow.
 2. Replace its **Text** with:
@@ -53,9 +53,9 @@ expression evaluation. Keep test messages short.
 
 ## Translate dynamic text
 
-![BLL evaluates the time in Text before Translate returns its Translation token](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-translate.svg)
+![Google Services Flow card example: Translate dynamic text](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/bll-translate-browser.png)
 
-*Illustration: use a Translate action to evaluate the expression. Its Translation output contains the result.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Use an action from [Google Translate Flowcards](Device-Google-Translate-Flowcards),
 not its Translate condition. A supported Text input can contain:

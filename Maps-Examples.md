@@ -10,9 +10,9 @@ Start with [Google Maps setup](App-Settings-Maps). These examples use public loc
 
 ## Look up a route once
 
-![Manual start connects to the one-off Maps action, then connects the travel time and distance to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-one-off.svg)
+![Google Services Flow card example: Look up a route once](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-one-off-browser.png)
 
-*Illustration: both numbers in the message come from the action in this run.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. [Add a Maps device](Device-Maps#add-a-saved-route) if you don't already have one. Connect **Start** to its **Calculate a one-off Google Maps route** action. It ignores the saved trip.
 2. Set **From** to `52.3780, 4.9008` and **To** to `52.3600, 4.8852` (public coordinates in Amsterdam). Choose the typed entry for each. Set **Mode** to **Foot**.
@@ -23,9 +23,9 @@ Expect a time and distance, not fixed numbers. If you get the error, try a publi
 
 ## Compare a fresh estimate
 
-![Fresh route condition sends distinct messages for estimates over 20 minutes, estimates at or below 20 minutes, and errors](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-limit.svg)
+![Google Services Flow card example: Compare a fresh estimate](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-limit-browser.png)
 
-*Illustration: “not longer” and “could not calculate” are different outcomes.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Add **Google Services → A new route estimate takes longer than a limit** (the app condition). Use the same coordinates and **Foot** mode as above. Set **Minutes** to `20`. Connect a manual **Start** to the condition.
 2. Connect the true path to a notification with `The walk is estimated to take more than 20 minutes.` Connect the false path to `The walk is estimated to take 20 minutes or less.`
@@ -35,9 +35,9 @@ The condition compares the unrounded estimate and does not output the calculated
 
 ## Check a saved trip
 
-![Manual start goes to the saved-route refresh action; a separate refreshed trigger sends minutes to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-saved-flow.svg)
+![Google Services Flow card example: Check a saved trip](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-saved-flow-browser.png)
 
-*Illustration: the refresh action has no output tokens. The device trigger supplies the minutes.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. [Add a Maps device](Device-Maps#add-a-saved-route). For a practice route, use the public coordinates above with **Walking** and leave **Show route image** off.
 2. In an Advanced Flow, connect a manual **Start** to the device's **Refresh saved Google Maps route**. For error handling, connect the action's error exit to a notification such as `Saved trip refresh failed. Check the Maps device.`

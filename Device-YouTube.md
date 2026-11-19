@@ -12,9 +12,9 @@ Search YouTube and use the first matching video's ID and link in a Flow. This de
 
 Enable YouTube Data API v3 and configure a suitable key in [App settings](App-Settings#google-api-key-for-youtube), then add **YouTube**. Searches request one video result. Both actions fire the device trigger on success; one action also returns tokens for the current run. If no video is found, the action fails with “Nothing found.” Search results can change; quota or key restrictions can also cause errors. See [Flow examples](Flow-Examples#search-youtube).
 
-![A first YouTube search sends its YouTube link token to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow.svg)
+![Google Services Flow card example: Setup and behavior](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow-browser.png)
 
-*Illustration: use a short search after pairing to check the key and receive a video link.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Flow cards
 

@@ -4,9 +4,9 @@
 
 In Homey, open **Apps → Google Services → Settings**. These settings apply to the whole app. Device settings such as speech speed and saved route endpoints are under [Devices](Devices).
 
-![App settings steps: enter the needed credential, save settings, check the service with a short test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings.svg)
+![The actual Save settings button in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings-browser.png)
 
-*Illustration: save the credential first, then test the service. Cloud speech also needs a voice selected and saved.*
+*The actual Save settings button in Google Services. It was not pressed for this screenshot.*
 
 ## Google Cloud Service Account JSON
 

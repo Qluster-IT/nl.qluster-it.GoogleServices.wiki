@@ -8,9 +8,9 @@ playback.
 
 ## Set up and test
 
-![Advanced Triggers receiver sends Text 1 to the Google speech condition; the Url trigger sends audio to the player](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/sequential-speech.svg)
+![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/sequential-speech-browser.png)
 
-*Illustration: one connection carries the sentence; a separate Flow connection carries the audio URL.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Make the [trigger-based Google announcement route](Flow-Examples#play-an-announcement) work with an app default voice.
 2. Follow [the Advanced Triggers Google Services guide](https://github.com/Qluster-IT/nl.qluster-it.AdvancedTriggers/wiki/App-Google-Services) for its sender and receiver setup. Use the same event name on both and select **Sequential** on the receiver.

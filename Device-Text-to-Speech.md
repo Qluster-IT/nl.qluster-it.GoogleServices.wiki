@@ -37,9 +37,9 @@ For a chime followed by speech, and for spacing out sentences, see [Play a sound
 
 ## SSML example
 
-![Supported speech markup shows a one-second pause between two sentences](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/ssml.svg)
+![Google Services Flow card example: SSML example](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/ssml-browser.png)
 
-*Illustration: the pause comes from the markup in the speech Text field, not a Flow delay.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 Google accepts supported [SSML](https://cloud.google.com/text-to-speech/docs/ssml), for example:
 

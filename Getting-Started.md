@@ -14,9 +14,9 @@ Install [Google Services](https://homey.app/a/nl.qluster-it.GoogleServices/) on 
 | [YouTube](Device-YouTube) | Google Cloud project, YouTube Data API v3 and API key | First matching video ID and link |
 | [Maps](Device-Maps) | Billed Google Cloud project, Routes API and a Maps API key | Travel time, distance and estimated arrival |
 
-![Setup branches: service-account JSON for cloud speech and translation, dedicated API keys for YouTube and Maps, no credential for Non-Cloud speech](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/setup-credentials.svg)
+![The actual Cloud credential fields in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/setup-credentials-browser.png)
 
-*Illustration: configure only the credentials for the feature you plan to use.*
+*The actual Cloud credential fields in Google Services. Credentials were cleared from this view for privacy; nothing was saved.*
 
 These are separate requirements. A Homey account is not a Google Cloud account. A service-account JSON is not a YouTube API key; configuring one does not configure the other. Non-Cloud speech does not require the cloud JSON. You still need internet access for these services.
 

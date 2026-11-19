@@ -4,9 +4,9 @@
 
 You need a Google Cloud project linked to an active billing account and a dedicated Maps API key. Maps does not use the cloud service-account JSON, Translate project ID or YouTube API key.
 
-![Maps service choices: Routes API for estimates, Places API (New) for suggestions, Maps Static API for images](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-api-choices.svg)
+![The actual Google Maps settings and API requirements](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-api-choices-browser.png)
 
-*Illustration: enable Routes API first. The other APIs are for optional features.*
+*The actual Google Maps settings and API requirements. Credential fields were cleared from this view for privacy; the changes were not saved.*
 
 ## Set up the key
 

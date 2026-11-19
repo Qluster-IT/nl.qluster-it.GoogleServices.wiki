@@ -15,9 +15,9 @@ Use Homey's Advanced Flow editor and a manual **Start** for tests. Save before r
 
 **Before you start:** set up [Text-to-Speech](Device-Text-to-Speech) and a speaker with a Homey action that accepts an audio URL. For cloud speech the speaker must reach Homey on port 47333 and support your encoding (MP3 by default).
 
-![Cloud speech action sends its Url token directly to the speaker's URL field](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/announcement.svg)
+![Google Services Flow card example: Play an announcement](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/announcement-browser.png)
 
-*Illustration: connect the speech action's Url output, not the Text token, to your player's URL input.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Connect **Start** to [Start TTS with voice at speed with pitch (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af). Enter `Dinner is ready.` Choose an English voice, set **Speed** to `1` and **Pitch** to `0`; leave device pitch at `0` too.
 2. Connect the successful output to your speaker's play-URL action. Put the speech action's **Url** token in the player's URL argument.
@@ -31,17 +31,17 @@ This follows the app author's [announcement tutorial](https://community.homey.ap
 
 Use [Music Url Converter](App-Music-Url-Converter) only on Homey models with supported speaker playback. With the setup above, connect the speech action's **Url** token to Music Url Converter's **Play URL** action, URL field. If using the trigger route instead, use that trigger's **Url**, not both routes. Test with `Dinner is ready.` in MP3. The converter's action completion does not confirm the speaker finished.
 
-![Google speech Url token goes to Music Url Converter Play URL](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker.svg)
+![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/homey-speaker-browser.png)
 
-*Illustration: the converter is the player for this setup; Google Services still only produces the URL.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Play a sound before speech
 
 **Before you start:** make the announcement work, set the default cloud voice, and set up [Universal Media Player](App-Universal-Media-Player) with a UPnP server (a server that shares media on your network). Put a short, known two-second MP3 such as `chime.mp3` on that server. Use the player that already plays your announcements.
 
-![Chime action Url goes to the player, then a short delay leads to the speech action](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime.svg)
+![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime-browser.png)
 
-*Illustration: the chime and speech each supply their own Url. The delay is not playback feedback.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Start with Universal Media Player's **Play a UPnP file** action that returns tokens. Select your chime in **File** and leave **Finish** off. Use the action's **Url** in the speaker action's URL field, not a separate UPnP URL trigger.
 2. On the speaker action's success path, add a four-second delay before the [speech action with tokens](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af) above. Enter `Dinner is ready.` Use its **Url** in a second speaker action. Connect errors to a notification, not to the next audio action.
@@ -49,17 +49,17 @@ Use [Music Url Converter](App-Music-Url-Converter) only on Homey models with sup
 
 For two spoken messages with an enabled trigger-based player Flow, use two **Start saying Text and finish** conditions chained from the first condition's true path to the next, with Text `Dinner is ready.` and `Please come to the table.` The conditions wait for the generated duration plus the device's delay, not for feedback from the speaker. Another speech request to the same device can replace the pending timer. See the [Advanced Triggers discussion](https://community.homey.app/t/65651/163) and [optional sequencing](App-Advanced-Triggers); Google Services does not queue independent requests.
 
-![Two waiting speech conditions connected by the first condition's true path; both send audio through a separate Url triggered Flow](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/two-speech-conditions.svg)
+![Google Services Flow card example: Play a sound before speech](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/two-speech-conditions-browser.png)
 
-*Illustration: chain the conditions by their true path, not by URL tokens. The separate trigger passes each Url to the player.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Translate a message
 
 **Before you start:** configure the Cloud Translation JSON and project ID, and add [Google Translate](Device-Google-Translate).
 
-![Translate action passes its Translation token to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow.svg)
+![Google Services Flow card example: Device settings and results](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow-browser.png)
 
-*Illustration: the Translation token is the translated sentence; Text to translate is the input.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Connect **Start** to [Translate (with tokens)](Device-Google-Translate-Flowcards-Actions-action-translate-af-oc). Enter `Hello`, choose **English** (`en`) under **Source Language** and **Dutch** (`nl`) under **Target Language**.
 2. Connect the success path to a notification. Insert **Translation** in the message. Connect the error path to a separate translation failure message.
@@ -69,9 +69,9 @@ For two spoken messages with an enabled trigger-based player Flow, use two **Sta
 
 **Before you start:** enable YouTube Data API v3, save a [YouTube API key](App-Settings#google-api-key-for-youtube) and add [YouTube](Device-YouTube).
 
-![YouTube search passes its YouTube link token to a notification](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow.svg)
+![Google Services Flow card example: Setup and behavior](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow-browser.png)
 
-*Illustration: use YouTube link for a clickable video URL; it is not an audio URL for a speech player.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Connect **Start** to [Search within YouTube (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af). Enter `Homey smart home`.
 2. Connect success to a notification with **YouTube link** in its message. Add a separate error notification for no result, invalid key or quota issues.
@@ -81,9 +81,9 @@ For two spoken messages with an enabled trigger-based player Flow, use two **Sta
 
 **Before you start:** make the translation and cloud announcement above work.
 
-![Translation output goes into speech Text, then the speech Url goes into the player URL](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translated-announcement.svg)
+![Google Services Flow card example: Combine translation and speech](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translated-announcement-browser.png)
 
-*Illustration: connect Translation to Text first, then connect Url to the player.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Keep the **Translate (with tokens)** action and its `Hello`, **English** → **Dutch** inputs. On success, connect to the [cloud speech action with tokens](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af).
 2. Insert **Translation** into the speech card's **Text**. Select a Dutch voice, **Speed** `1` and **Pitch** `0` (also `0` on the device). Connect success to the speaker action with **Url** in its URL field.

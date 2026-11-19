@@ -16,9 +16,9 @@ Save a regular trip, refresh it when you need an estimate and view the result on
 3. Choose **Travel mode**: **Driving (with traffic)** (default), **Public transit**, **Walking** or **Cycling**. Leave the image options on only if you want them and have configured the necessary APIs. Select **Continue**, then add the listed device.
 4. Open your device and press **Refresh route**. Check travel time, distance and **Last refreshed**. To see the image, open the device's **Google Maps route** camera image.
 
-![Saved Maps route steps from endpoints and mode to Refresh route and the device readings](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-device.svg)
+![Google Services Flow card example: Add a saved route](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-device-browser.png)
 
-*Illustration: saving a route does not calculate it. Press Refresh route to get the first estimate.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Device settings
 
@@ -41,9 +41,9 @@ The app does not poll. Refresh with the device button or [the saved-route action
 
 ## Change a saved route
 
-![Edit a saved route in Repair, save the new settings, then press Refresh route](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-repair.svg)
+![The actual Maps Repair form with addresses cleared from this view for privacy](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-repair-browser.png)
 
-*Illustration: save the new route in Repair, then refresh it on the device before reading the estimate.*
+*The actual Maps Repair form with addresses cleared from this view for privacy. No route settings were saved and no route was refreshed.*
 
 Open the device's **Repair** screen to choose new suggestions or type addresses, then select **Save route settings**. In **Advanced Settings** you can enter addresses and coordinates directly; don't paste a place ID there. If Repair cannot recover a previously saved location, enter or select it again. Changing endpoints, location switches, mode or the device image toggle can clear the existing readings. For a traffic-color-only change, the new option applies on the next refresh. Press **Refresh route** and check **Last refreshed**.
 

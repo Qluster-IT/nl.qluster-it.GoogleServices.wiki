@@ -8,9 +8,9 @@ must play both the chime and the speech.
 
 ## Set up and test
 
-![UPnP file's Url plays first, then a short delay separates it from speech playback](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime.svg)
+![Google Services Flow card example: Set up and test](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/chime-browser.png)
 
-*Illustration: the media app supplies the first Url and Google Services supplies the second.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 1. Add a [UPnP Player](https://github.com/Qluster-IT/nl.qluster-it.UniversalMediaPlayer/wiki/Getting-Started)
    and verify one short known-good sound.

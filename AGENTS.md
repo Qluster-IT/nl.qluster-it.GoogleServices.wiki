@@ -1,3 +1,3 @@
 # Wiki instructions
 
-Follow `C:\Users\Qlustrator\.copilot\instructions\homey-app.md` and `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` when maintaining this Wiki. Verify behavior against the current Google Services app source.
+Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` for Wiki guidance, `C:\Users\Qlustrator\.copilot\instructions\homey-develop.md` for development and Homey testing, and `C:\Users\Qlustrator\.copilot\instructions\homey-app.md` for relevant app conventions. Verify behavior against the current Google Services app source.

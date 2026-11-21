@@ -42,4 +42,4 @@ Some APIs require a billing account. Linking one does not itself mean a charge, 
 
 ## Save and check
 
-Select **Save settings**. **Settings saved.** confirms that Homey stored your changes, not that Google accepted a request. If one field cannot be saved, earlier changes may already be saved; read the message and retry. After saving or rotating a credential, run its service check or try the relevant [first Flow](Flow-Examples) or [Maps example](Maps-Examples). Don't share keys, device locations or generated speech URLs when reporting a problem.
+Select **Save settings**. **Settings saved.** confirms that Homey stored your changes, not that Google accepted a request. If one field cannot be saved, earlier changes may already be saved; read the message and retry. After saving or rotating a credential, run its service check or try the relevant [first Flow](Flow-Examples) or [Maps example](Maps-Examples). Don't share keys, device locations or generated speech URLs when reporting a problem, including in screenshots. Crop out sensitive fields or cover them with an opaque solid block, then inspect the exported image to confirm no values remain.

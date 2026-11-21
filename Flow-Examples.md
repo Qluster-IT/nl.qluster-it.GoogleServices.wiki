@@ -18,7 +18,7 @@ Use Homey's Advanced Flow editor and a manual **Start** for tests. Save before r
 
 ![Google Services Flow card example: Play an announcement](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/announcement-browser.png)
 
-1. Connect **Start** to [Start TTS with voice at speed with pitch (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af). Enter `Dinner is ready.` Choose an English voice, set **Speed** to `1` and **Pitch** to `0`; leave device pitch at `0` too.
+1. Connect **Start** to [Start TTS with voice at speed with pitch (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af). Enter `Dinner is ready.` Choose an English voice, set **Speed** to `1` and **Pitch** to `0`.
 2. Connect the successful output to your speaker's play-URL action. Put the speech action's **Url** token in the player's URL argument.
 3. Add a private failure notification on the speech action's error path. Save and run: you should hear the sentence. **Duration** is audio length in milliseconds, not a playback acknowledgment. If the Flow succeeds but there is no sound, [check the player and URL](Troubleshooting#speech-url-does-not-play).
 
@@ -59,7 +59,7 @@ Use [Music Url Converter](App-Music-Url-Converter) only on Homey models with sup
 2. On the speaker action's success path, add a four-second delay before the [speech action with tokens](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af) above. Enter `Dinner is ready.` Use its **Url** in a second speaker action. Connect errors to a notification, not to the next audio action.
 3. Save and run. Expect the chime, then the sentence. Allow more time if they overlap or the chime starts late. Prefer actual playback completion from the player if it provides it.
 
-For two spoken messages with an enabled trigger-based player Flow, use two **Start saying Text and finish** conditions chained from the first condition's true path to the next, with Text `Dinner is ready.` and `Please come to the table.` The conditions wait for the generated duration plus the device's delay, not for feedback from the speaker. Another speech request to the same device can replace the pending timer. See the [Advanced Triggers discussion](https://community.homey.app/t/65651/163) and [optional sequencing](App-Advanced-Triggers); Google Services does not queue independent requests.
+For two spoken messages with an enabled trigger-based player Flow, use two **Start saying Text and finish** conditions chained from the first condition's true path to the next, with Text `Dinner is ready.` and `Please come to the table.` The conditions wait for the generated duration plus the device's delay, not for feedback from the speaker. Another speech request to the same device can replace the pending timer. See the [Advanced Triggers discussion](https://community.homey.app/t/65651/163) and [optional sequencing](App-Advanced-Triggers). Direct managed speaker announcements have their own queue.
 
 ![Live Homey Flow editor screenshot of two Cloud Text-to-Speech conditions](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/cloud-tts-sequencing-live.png)
 
@@ -96,7 +96,7 @@ For two spoken messages with an enabled trigger-based player Flow, use two **Sta
 ![Google Services Flow card example: Combine translation and speech](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translated-announcement-browser.png)
 
 1. Keep the **Translate (with tokens)** action and its `Hello`, **English** → **Dutch** inputs. On success, connect to the [cloud speech action with tokens](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-af).
-2. Insert **Translation** into the speech card's **Text**. Select a Dutch voice, **Speed** `1` and **Pitch** `0` (also `0` on the device). Connect success to the speaker action with **Url** in its URL field.
+2. Insert **Translation** into the speech card's **Text**. Select a Dutch voice, **Speed** `1` and **Pitch** `0`. Connect success to the speaker action with **Url** in its URL field.
 3. Connect both error paths to notifications, not the speaker. Save and run. Expect the player to speak the Dutch translation. Don't also route the trigger to the same speaker.
 
 To add the current time or another expression to **Text**, see [BLL coding](BLL-Coding). For a trip estimate, go to [Maps examples](Maps-Examples).

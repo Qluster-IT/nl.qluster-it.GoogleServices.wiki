@@ -16,10 +16,10 @@ Generates speech, triggers the URL Flow and waits for estimated completion.
 No card output tokens. The condition succeeds after its operation; device values may be used by later cards.
 
 The URL trigger routes the audio; the condition waits for estimated duration plus delay, not confirmed playback. A later speech request on the same device replaces the timer.
-A zero pitch or gain falls back to the device setting in the current implementation; set the device value to zero too if needed.
+An explicit pitch or volume gain of `0` overrides the device setting when that input is available.
 
 ## Example
 
-Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, set Speed to `1`, set Pitch to `0` and the device pitch to `0`, set Volume Gain to `0` and the device gain to `0`. Run the Flow. The URL route should play the sentence on the selected speaker.
+Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, set Speed to `1`, set Pitch to `0`, set Volume Gain to `0`. Run the Flow. The URL route should play the sentence on the selected speaker.
 
 [Device setup](Device-Text-to-Speech) · [Conditions](Device-Text-to-Speech-Flowcards-Conditions) · [Troubleshooting](Troubleshooting)

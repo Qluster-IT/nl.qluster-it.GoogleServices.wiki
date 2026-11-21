@@ -5,6 +5,7 @@
 - [Voice settings](#voice-list-is-empty-or-voice-does-not-stick)
 - [Speech playback](#speech-url-does-not-play)
 - [Direct speaker announcements](#direct-speaker-announcement-fails-or-stays-in-transitioning)
+- [Automatic TV power](#automatic-tv-power-does-not-work)
 - [Speech timing](#speech-timing-or-pauses-are-wrong)
 - [Translation](#translation-or-language-suggestions-fail)
 - [YouTube](#youtube-search-fails)
@@ -31,6 +32,13 @@
 2. For a managed UPnP/DLNA speaker, wait while playback is changing. If it remains **TRANSITIONING**, check or restart the renderer before trying again. Google Services fails without replacing the current source; pending queued announcements are skipped.
 3. A Windows Digital Media Renderer may report the end of a clip as paused at zero. Google Services only treats that as completion after it has seen recent near-end playback progress for the same announcement. An ordinary pause, stale progress or a different track is not proof that the announcement finished.
 4. If Sonos playback or group restoration fails, check the room's own topology and playback state before retrying. Do not assume a timed-out detach or a **Play** response proves that the original group and source have been restored. See [speaker settings](App-Settings-Speakers) for mode choices.
+
+## Automatic TV power does not work
+
+1. Switch the Samsung TV on before selecting it under **Speakers → Automatic TV power**. If it is missing, use **Refresh speakers**, then allow Google Services on the TV if asked.
+2. Check the right opt-in: **Also for "All speakers"** is separate from the individual TV selection, and a saved group has its own per-TV option. Choices that exclude TVs do not switch them on.
+3. If an unreachable TV wakes without first reporting standby, the app leaves it on afterwards. It also avoids pressing power when a Frame TV's art-mode state is unknown, or when another detectable media source is playing.
+4. Review the [automatic TV power limitations](App-Settings-Speakers#automatic-tv-power), especially the warning about live TV and HDMI inputs. Automatic power is for announcements only.
 
 ## Speech timing or pauses are wrong
 

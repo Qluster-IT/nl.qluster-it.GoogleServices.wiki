@@ -15,10 +15,10 @@ Generates a URL and updates device values without triggering playback.
 No card output tokens. The condition succeeds after its operation; device values may be used by later cards.
 
 The generated URL and duration are stored on the device. This condition does not fire Url triggered or play audio.
-A zero pitch or gain falls back to the device setting in the current implementation; set the device value to zero too if needed.
+An explicit pitch or volume gain of `0` overrides the device setting when that input is available.
 
 ## Example
 
-Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, set Speed to `1`, set Pitch to `0` and the device pitch to `0`. Run the Flow. The device URL and duration update; use the URL in a later player action.
+Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use Text `Dinner is ready.`, set Speed to `1`, set Pitch to `0`. Run the Flow. The device URL and duration update; use the URL in a later player action.
 
 [Device setup](Device-Text-to-Speech) · [Conditions](Device-Text-to-Speech-Flowcards-Conditions) · [Troubleshooting](Troubleshooting)

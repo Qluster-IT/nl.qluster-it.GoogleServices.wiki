@@ -6,7 +6,7 @@
 
 *Device artwork from Google Services.*
 
-This device creates a Google-hosted speech URL without a configured Google Cloud account. It still needs internet access and a separate player that can fetch and play the URL.
+This device creates a Google-hosted speech URL without a configured Google Cloud account. It needs internet access and can either send the URL to a separate player or announce directly on a supported speaker.
 
 ## Setup and settings
 

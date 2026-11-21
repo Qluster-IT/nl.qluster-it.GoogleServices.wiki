@@ -13,6 +13,7 @@ Turn text into speech, translate a message, find a YouTube video, or check a tri
 | Understand accounts, APIs and costs | [Getting started](Getting-Started) |
 | Set a Google credential, Maps key or voice | [App settings](App-Settings) |
 | Create a speaker group or choose a Sonos mode | [Speaker settings](App-Settings-Speakers) |
+| Set up automatic Samsung TV power for announcements | [Automatic TV power](App-Settings-Speakers#automatic-tv-power) |
 | Add a device | [Devices](Devices) |
 | Check a regular trip or compare a fresh estimate | [Maps examples](Maps-Examples) |
 | Play my first announcement | [Flow examples](Flow-Examples#play-an-announcement) |

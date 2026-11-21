@@ -83,6 +83,7 @@ Use the Google Services app condition to check a fresh Maps estimate without a d
 
 | Card | Purpose |
 | --- | --- |
+| [Announce text on a speaker](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-announce-googletts) | Plays short speech directly on selected speakers. |
 | [Start saying Text](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts) | Generates a speech URL and triggers the URL Flow. |
 | [Start saying Text slow speed](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-slow) | Generates a slow speech URL and triggers the URL Flow. |
 | [Start saying Text (with tokens)](Device-Text-to-Speech-Non-Cloud-Flowcards-Actions-start-googletts-af) | Triggers the URL Flow and returns tokens. |

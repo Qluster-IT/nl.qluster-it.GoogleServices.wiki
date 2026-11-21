@@ -18,10 +18,10 @@ Generates speech and triggers the URL Flow; also returns tokens.
 - **Duration** (`duration`): Audio duration in milliseconds, not confirmed playback.
 
 This action fires Url triggered. Connect its Url to a player or use the action token directly; avoid both routes to the same player.
-Zero pitch falls back to the device's pitch. Set the device pitch to zero if you want no adjustment.
+An explicit pitch of `0` overrides the device pitch.
 
 ## Example
 
-Use Text `Dinner is ready.`, select an English voice, set Speed to `1` and set both the card and device pitch to `0`. In the [announcement example](Flow-Examples#play-an-announcement), pass this action's **Url** to the speaker's URL field.
+Use Text `Dinner is ready.`, select an English voice, set Speed to `1` and set the card pitch to `0`. In the [announcement example](Flow-Examples#play-an-announcement), pass this action's **Url** to the speaker's URL field.
 
 [Device setup](Device-Text-to-Speech) · [Actions](Device-Text-to-Speech-Flowcards-Actions) · [Troubleshooting](Troubleshooting)

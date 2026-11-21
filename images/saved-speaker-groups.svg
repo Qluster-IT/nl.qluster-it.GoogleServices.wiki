@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" role="img" aria-labelledby="title desc">
+  <title id="title">Set up and reuse a saved speaker group</title>
+  <desc id="desc">Create a named group in Google Services app settings, select discovered speakers, then select that group in a Flow or as a device default.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#6b7280"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202124; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 22px; fill: #596273; }
+      .head { font-size: 27px; font-weight: 700; }
+      .body { font-size: 23px; }
+      .small { font-size: 20px; }
+    </style>
+  </defs>
+  <rect width="700" height="900" fill="#f7f8fa"/>
+  <text class="title" x="40" y="58">Create a speaker group</text>
+  <text class="subtitle" x="40" y="95">Illustration - not a Homey screenshot</text>
+
+  <rect x="40" y="135" width="620" height="155" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="178" r="24" fill="#8db000"/>
+  <text x="82" y="186" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">1</text>
+  <text class="head" x="122" y="182">App settings → Speakers</text>
+  <text class="body" x="72" y="231">Choose Add group and enter a name.</text>
+
+  <path d="M350 300V325" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="340" width="620" height="180" rx="18" fill="#fff" stroke="#8db000" stroke-width="3"/>
+  <circle cx="82" cy="383" r="24" fill="#8db000"/>
+  <text x="82" y="391" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">2</text>
+  <text class="head" x="122" y="387">Choose speakers</text>
+  <text class="body" x="72" y="437">Select discovered devices. Optionally</text>
+  <text class="body" x="72" y="471">balance or cap announcement volume.</text>
+  <text class="small" x="72" y="503">Save the group.</text>
+
+  <path d="M350 530V555" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="570" width="620" height="155" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="613" r="24" fill="#8db000"/>
+  <text x="82" y="621" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">3</text>
+  <text class="head" x="122" y="617">Reuse the group</text>
+  <text class="body" x="72" y="667">Choose it in a Flow or as a device</text>
+  <text class="body" x="72" y="701">default speaker.</text>
+
+  <rect x="40" y="755" width="620" height="108" rx="16" fill="#eef5d9" stroke="#c9d99b" stroke-width="2"/>
+  <text class="small" x="64" y="797">A saved group selects announcement targets;</text>
+  <text class="small" x="64" y="827">it does not permanently group speakers.</text>
+
+  <text class="small" x="40" y="890" fill="#596273">Offline members are skipped. Use Refresh speakers for a new scan.</text>
+</svg>

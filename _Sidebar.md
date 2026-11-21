@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting started](Getting-Started)
 - [App settings](App-Settings)
+    - [Speaker settings](App-Settings-Speakers)
     - [Google Maps setup](App-Settings-Maps)
 - [Devices](Devices)
     - [Text-to-Speech](Device-Text-to-Speech)

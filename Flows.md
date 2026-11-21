@@ -32,7 +32,7 @@ Use the Google Services app condition to check a fresh Maps estimate without a d
 | Card | Purpose |
 | --- | --- |
 | [Url triggered](Device-Text-to-Speech-Flowcards-Triggers-cloudurl-trigger) | Passes the generated speech URL to a Flow. |
-| [Finished](Device-Text-to-Speech-Flowcards-Triggers-finished-trigger) | Scheduled completion event; see the current limitation. |
+| [Finished](Device-Text-to-Speech-Flowcards-Triggers-finished-trigger) | Fires after the generated audio duration and device delay; it is not speaker feedback. |
 
 #### Conditions
 
@@ -56,6 +56,7 @@ Use the Google Services app condition to check a fresh Maps estimate without a d
 
 | Card | Purpose |
 | --- | --- |
+| [Announce text on a speaker](Device-Text-to-Speech-Flowcards-Actions-announce-googlecloudtts) | Generates Cloud speech and plays it directly on selected speakers. |
 | [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume-af) | Generates speech and triggers the URL Flow; also returns tokens. |
 | [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume) | Generates speech and triggers the URL Flow. |
 | [Start saying Text](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts) | Generates speech and triggers the URL Flow. |
@@ -91,6 +92,12 @@ Use the Google Services app condition to check a fresh Maps estimate without a d
 
 [Google Translate Flowcards](Device-Google-Translate-Flowcards)
 
+#### Triggers
+
+| Card | Purpose |
+| --- | --- |
+| [Translation announced on a speaker](Device-Google-Translate-Flowcards-Triggers-translation-announced) | Runs after successful direct playback when enabled in device settings. |
+
 #### Conditions
 
 | Card | Purpose |
@@ -101,6 +108,7 @@ Use the Google Services app condition to check a fresh Maps estimate without a d
 
 | Card | Purpose |
 | --- | --- |
+| [Translate and announce text on a speaker](Device-Google-Translate-Flowcards-Actions-translate-and-announce) | Translates and plays the result directly on selected speakers. |
 | [Translate Text from Source Language into Target Language](Device-Google-Translate-Flowcards-Actions-action-translate-oc) | Translates using selected or device-default languages and updates device values. |
 | [Translate Text from Source Language into Target Language (with tokens)](Device-Google-Translate-Flowcards-Actions-action-translate-af-oc) | Translates using selected or device-default languages and returns tokens. |
 

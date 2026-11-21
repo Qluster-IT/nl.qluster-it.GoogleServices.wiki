@@ -1,6 +1,6 @@
 # Google Services
 
-Turn text into speech, translate a message, find a YouTube video, or check a trip with Google Maps. This guide covers Google Services 2.1.1 on Homey Pro. The speech devices create an audio URL; a compatible player plays it.
+Turn text into speech, translate a message, find a YouTube video, or check a trip with Google Maps. This guide covers Google Services 3.1.2 on Homey Pro. Speech devices can create an audio URL for a compatible player or announce directly on supported speakers.
 
 ![Google Services Flow card example: Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/service-overview-browser.png)
 
@@ -12,9 +12,11 @@ Turn text into speech, translate a message, find a YouTube video, or check a tri
 | --- | --- |
 | Understand accounts, APIs and costs | [Getting started](Getting-Started) |
 | Set a Google credential, Maps key or voice | [App settings](App-Settings) |
+| Create a speaker group or choose a Sonos mode | [Speaker settings](App-Settings-Speakers) |
 | Add a device | [Devices](Devices) |
 | Check a regular trip or compare a fresh estimate | [Maps examples](Maps-Examples) |
 | Play my first announcement | [Flow examples](Flow-Examples#play-an-announcement) |
+| Announce directly on a speaker | [Direct speaker example](Flow-Examples#direct-speaker-announcement) |
 | Translate or search for a video | [Flow examples](Flow-Examples) |
 | Find a particular card | [Flow cards](Flows) |
 | Add a date or calculation to speech or translation | [BLL coding](BLL-Coding) |

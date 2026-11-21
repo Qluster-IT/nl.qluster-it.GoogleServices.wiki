@@ -2,8 +2,11 @@
 
 # Text-to-Speech: Actions
 
+The direct announcement action plays Cloud TTS on a supported speaker without a separate URL-player action.
+
 | Card | Purpose |
 | --- | --- |
+| [Announce text on a speaker](Device-Text-to-Speech-Flowcards-Actions-announce-googlecloudtts) | Generates speech with the device's Cloud settings and plays it on selected speakers. |
 | [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain (with tokens)](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume-af) | Generates speech and triggers the URL Flow; also returns tokens. |
 | [Start saying Text in Voice speed Speed pitch Pitch with volume gain Volume Gain](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts-voice-speed-pitch-volume) | Generates speech and triggers the URL Flow. |
 | [Start saying Text](Device-Text-to-Speech-Flowcards-Actions-start-googlecloudtts) | Generates speech and triggers the URL Flow. |

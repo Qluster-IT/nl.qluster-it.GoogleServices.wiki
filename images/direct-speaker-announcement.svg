@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Direct speaker announcement illustration</title>
+  <desc id="desc">A Flow starts a Cloud Text-to-Speech announcement, which plays on selected speakers. Choose whether the Flow continues immediately or waits for playback and restoration.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#6b7280"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202124; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 22px; fill: #596273; }
+      .head { font-size: 27px; font-weight: 700; }
+      .body { font-size: 24px; }
+      .small { font-size: 21px; }
+    </style>
+  </defs>
+  <rect width="700" height="1000" fill="#f7f8fa"/>
+  <text class="title" x="40" y="58">Direct speaker announcement</text>
+  <text class="subtitle" x="40" y="95">Illustration - not a Homey screenshot</text>
+
+  <rect x="40" y="140" width="620" height="120" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="181" r="24" fill="#8db000"/>
+  <text x="82" y="189" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">1</text>
+  <text class="head" x="122" y="185">Start the Flow</text>
+  <text class="body" x="122" y="225">A manual start or your chosen trigger</text>
+
+  <path d="M350 270V295" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="310" width="620" height="190" rx="18" fill="#fff" stroke="#8db000" stroke-width="3"/>
+  <circle cx="82" cy="351" r="24" fill="#8db000"/>
+  <text x="82" y="359" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">2</text>
+  <text class="head" x="122" y="355">Cloud Text-to-Speech</text>
+  <text class="body" x="70" y="407">Announce text on a speaker</text>
+  <text class="small" x="70" y="447">Text or SSML, speaker, volume,</text>
+  <text class="small" x="70" y="477">Sonos mode and completion</text>
+
+  <path d="M350 510V535" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="550" width="620" height="160" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="591" r="24" fill="#8db000"/>
+  <text x="82" y="599" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">3</text>
+  <text class="head" x="122" y="595">Selected speakers</text>
+  <text class="body" x="70" y="647">Google Cast, Sonos or compatible</text>
+  <text class="body" x="70" y="681">UPnP/DLNA devices</text>
+
+  <rect x="40" y="745" width="620" height="210" rx="16" fill="#eef5d9" stroke="#c9d99b" stroke-width="2"/>
+  <text class="head" x="70" y="790">Continue (default)</text>
+  <text class="body" x="70" y="827">Continues after playback starts;</text>
+  <text class="small" x="70" y="857">restoration continues in the background.</text>
+  <text class="head" x="70" y="895">Wait to finish</text>
+  <text class="small" x="70" y="925">Wait for playback and restoration where supported.</text>
+
+  <text class="small" x="40" y="985" fill="#596273">No separate URL-player action is needed.</text>
+</svg>

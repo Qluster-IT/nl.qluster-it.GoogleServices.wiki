@@ -2,7 +2,7 @@
 
 # App settings
 
-In Homey, open **Apps → Google Services → Settings**. These settings apply to the whole app. Device settings such as speech speed and saved route endpoints are under [Devices](Devices).
+In Homey, open **Apps → Google Services → Settings**. These settings apply to the whole app. Speaker groups and the Sonos announcement default are on the [Speakers tab](App-Settings-Speakers). Device settings such as speech speed and saved route endpoints are under [Devices](Devices).
 
 ![The actual Save settings button in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings-browser.png)
 
@@ -26,6 +26,16 @@ In **YouTube API key**, enter the key for a project with **YouTube Data API v3**
 
 In **Google Maps**, enter a dedicated **Maps API key** (empty by default). **Enable route images** and **Enable traffic colors on route images** start on. Follow [Google Maps setup](App-Settings-Maps) to choose which APIs and options you need, understand costs, and test the key.
 
+## Test services
+
+The settings page has separate checks for **Cloud Text-to-Speech**, **Translate**, **YouTube search**, **Routes API**, optional **address suggestions**, and optional **route images**. Save your credentials first: each check uses saved settings and sends a sample request to Google. A successful check confirms that sample request, not every voice, route, or billing tier.
+
+![Illustration of saving credentials and testing configured Google services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/google-service-checks.svg)
+
+*Illustration, not a Homey screenshot: save first, run only the service checks you need, and read each result.*
+
+Some APIs require a billing account. Linking one does not itself mean a charge, but charges can depend on usage and apply beyond relevant allowances. Check [Google's current pricing and quotas](Getting-Started#google-cloud-setup) and monitor your project's usage. The optional Maps checks make separate requests; run only the checks for APIs you enabled.
+
 ## Save and check
 
-Select **Save settings**. **Settings saved.** confirms that Homey stored your changes, not that Google accepted a request. If one field cannot be saved, earlier changes may already be saved; read the message and retry. After saving or rotating a credential, try the relevant [first Flow](Flow-Examples) or [Maps example](Maps-Examples). Don't share keys, device locations or generated speech URLs when reporting a problem.
+Select **Save settings**. **Settings saved.** confirms that Homey stored your changes, not that Google accepted a request. If one field cannot be saved, earlier changes may already be saved; read the message and retry. After saving or rotating a credential, run its service check or try the relevant [first Flow](Flow-Examples) or [Maps example](Maps-Examples). Don't share keys, device locations or generated speech URLs when reporting a problem.

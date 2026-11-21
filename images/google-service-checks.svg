@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Test Google service settings</title>
+  <desc id="desc">Save credentials first, run the matching service test, and read its status. The tests use saved settings and make sample requests that may count toward quota or cost.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#6b7280"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202124; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 22px; fill: #596273; }
+      .head { font-size: 26px; font-weight: 700; }
+      .body { font-size: 22px; }
+      .small { font-size: 19px; }
+    </style>
+  </defs>
+  <rect width="700" height="1000" fill="#f7f8fa"/>
+  <text class="title" x="40" y="58">Test a Google service</text>
+  <text class="subtitle" x="40" y="95">Illustration - not a Homey screenshot</text>
+
+  <rect x="40" y="135" width="620" height="130" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="178" r="24" fill="#8db000"/>
+  <text x="82" y="186" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">1</text>
+  <text class="head" x="122" y="183">Save settings first</text>
+  <text class="body" x="72" y="232">Tests use saved credentials.</text>
+
+  <path d="M350 275V300" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="315" width="620" height="130" rx="18" fill="#fff" stroke="#8db000" stroke-width="3"/>
+  <circle cx="82" cy="358" r="24" fill="#8db000"/>
+  <text x="82" y="366" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">2</text>
+  <text class="head" x="122" y="363">Run the matching test</text>
+  <text class="body" x="72" y="412">Each check sends a sample request to Google.</text>
+
+  <path d="M350 455V480" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="495" width="620" height="130" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <circle cx="82" cy="538" r="24" fill="#8db000"/>
+  <text x="82" y="546" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">3</text>
+  <text class="head" x="122" y="543">Read the status</text>
+  <text class="body" x="72" y="592">Check the result for that service.</text>
+
+  <rect x="40" y="655" width="620" height="205" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <text class="head" x="70" y="700">Available checks</text>
+  <text class="body" x="70" y="746">Cloud Text-to-Speech</text>
+  <text class="body" x="70" y="780">Translate and YouTube search</text>
+  <text class="body" x="70" y="814">Routes API and optional Maps checks</text>
+  <text class="small" x="70" y="845">Test only the services you configured.</text>
+
+  <rect x="40" y="880" width="620" height="85" rx="14" fill="#fff4d6" stroke="#ead08a" stroke-width="2"/>
+  <text class="small" x="64" y="916">Requests may use quota or incur charges.</text>
+  <text class="small" x="64" y="945">Check pricing and monitor Google Cloud usage.</text>
+</svg>

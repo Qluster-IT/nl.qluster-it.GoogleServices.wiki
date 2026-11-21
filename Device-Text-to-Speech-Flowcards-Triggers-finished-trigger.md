@@ -2,7 +2,7 @@
 
 # Finished
 
-Scheduled completion event; see the current limitation.
+Scheduled completion event based on the generated audio duration and device delay, not speaker feedback.
 
 ## Inputs
 
@@ -14,10 +14,12 @@ No additional inputs. Select the device instance for this card.
 - **Text** (`text`): Input text.
 - **Duration** (`duration`): Audio duration in milliseconds, not confirmed playback.
 
-The timer is based on duration and delay, not player feedback. The current trigger listener checks an ID not supplied by the trigger, so this event may not match; do not rely on it for safety or sequencing.
+The timer is based on audio duration plus the device's configured delay. It does not confirm that a player actually finished. A newer request on the same device replaces its pending timer.
+
+For direct speaker announcements, this trigger runs only when **Run When cards for speaker announcements** is enabled in the device settings and playback succeeds. It is not fired for failed announcements.
 
 ## Example
 
-Set up the [announcement route](Flow-Examples#play-an-announcement) first. Use this trigger in the receiving Flow and run a speech action with Text `Dinner is ready.`. Because of the listener limitation above, do not assume this trigger will fire.
+Connect this trigger to a follow-up action that can tolerate an estimated completion time. Do not use it as proof of playback; prefer actual player feedback when available.
 
 [Device setup](Device-Text-to-Speech) · [Triggers](Device-Text-to-Speech-Flowcards-Triggers) · [Troubleshooting](Troubleshooting)

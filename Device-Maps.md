@@ -7,6 +7,7 @@ Save a regular trip, refresh it when you need an estimate and view the result on
 - [Add a saved route](#add-a-saved-route)
 - [Device settings](#device-settings)
 - [Readings and route image](#readings-and-route-image)
+- [Calculate when to leave](#calculate-when-to-leave)
 - [Change a saved route](#change-a-saved-route)
 
 ## Add a saved route
@@ -27,6 +28,8 @@ Save a regular trip, refresh it when you need an estimate and view the result on
 | **Travel mode** | Driving (with traffic). Google may not offer every mode for every trip. |
 | **Show route image** | On. Also requires the app-wide image option and Maps Static API. |
 | **Show traffic on route images** | On. Applies to driving images when both app and device allow traffic colors. See [cost and options](App-Settings-Maps#image-options). |
+| **Arrive by** | Empty by default. Enter `YYYY-MM-DD HH:mm` in Homey's time zone to calculate a leave-by time. |
+| **Departure buffer (minutes)** | `0` by default; extra time to allow before the arrival deadline. |
 
 ## Readings and route image
 
@@ -34,8 +37,19 @@ Save a regular trip, refresh it when you need an estimate and view the result on
 - **Google Maps estimated arrival:** estimated time at the request plus Google's duration, shown in Homey's time zone. The refreshed trigger supplies an ISO 8601 timestamp in UTC instead.
 - **Estimated traffic delay:** for driving, the difference between the estimate and Google's traffic-free baseline, rounded to one decimal place and never negative. It is blank when Google does not supply a usable traffic-aware comparison. The reading does not need traffic colors.
 - **Last refreshed:** date and time of the last successful refresh, in Homey's time zone.
+- **Leave by:** arrival deadline minus the latest successful travel-time estimate and departure buffer, rounded down to a minute. It is blank until both a valid deadline and an estimate are available.
 
 The app does not poll. Refresh with the device button or [the saved-route action](Device-Maps-Flowcards-Actions-maps-refresh-route). If a calculation fails, prior readings can still be present; check the timestamp or use the error branch. A successful calculation does not guarantee an image. Homey asks for the image when needed, then reuses it until the next refresh; if the request fails, refresh to retry. An image without traffic data or with a route too detailed to color can show a blue route. Turning off images in app settings blocks image requests; refresh after changing image options.
+
+## Calculate when to leave
+
+![Illustration of the Maps Leave by calculation](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-leave-by.svg)
+
+*Illustration, not a Homey screenshot: Leave by subtracts the latest route estimate and the buffer from Arrive by.*
+
+Set **Arrive by** in **Advanced Settings** using the 24-hour format `YYYY-MM-DD HH:mm`, in Homey's time zone. Set **Departure buffer (minutes)** if you want extra time beyond the estimate. The calculation uses the most recent successful route duration, not a traffic prediction for the planned departure time. Changing the deadline or buffer does not make another Google request; refresh the route to update the estimate.
+
+If **Leave by** stays blank, check that the arrival time is a real, unambiguous local date and that the device has a successful route estimate. A time skipped or repeated during a daylight-saving clock change cannot be resolved automatically. Clear **Arrive by** to hide the reading.
 
 ## Change a saved route
 

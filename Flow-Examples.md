@@ -3,6 +3,7 @@
 # Flow examples
 
 - [Play an announcement](#play-an-announcement)
+- [Direct speaker announcement](#direct-speaker-announcement)
 - [Play a sound before speech](#play-a-sound-before-speech)
 - [Translate a message](#translate-a-message)
 - [Search YouTube](#search-youtube)
@@ -24,6 +25,23 @@ Use Homey's Advanced Flow editor and a manual **Start** for tests. Save before r
 For regular Flows or waiting conditions, make one enabled Flow with **Url triggered** for the same speech device, passing its **Url** token to the player. A different Flow can then run **Start TTS**. Choose either this trigger route or the direct token connection for the same player; cloud token actions also fire the trigger. For [Non-Cloud speech](Device-Text-to-Speech-Non-Cloud) use its own **Start TTS** action or **Url triggered** card and a short text up to 200 characters.
 
 This follows the app author's [announcement tutorial](https://community.homey.app/t/43481). [Edgar's Advanced Flow](https://community.homey.app/t/71507/1) routes announcements by room with sensors and variables; Google Services doesn't determine your room.
+
+### Direct speaker announcement
+
+For Google Cast, Sonos or a compatible UPnP/DLNA speaker, you can have Google Services play directly instead of passing a speech URL to a separate player.
+
+![Illustration of a direct Cloud Text-to-Speech speaker announcement](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/direct-speaker-announcement.svg)
+
+*Illustration, not a Homey screenshot: a Cloud Text-to-Speech action sends speech to the selected speakers and can wait for playback to finish.*
+
+1. Add a **Text-to-Speech** device and finish [Cloud Text-to-Speech setup](Getting-Started#google-cloud-setup). In Pair or Repair, select a default speaker if you want the device to use one.
+2. In an Advanced Flow, connect **Start** to **Announce text on a speaker**. Enter `Dinner is ready.` Choose a speaker, saved group or **All speakers** in the picker. If you leave **Speaker** empty, the device default is used.
+3. Leave **Speaker volume (%)** empty to keep the current volume, or enter `0`–`100` (`0` is a valid override). For Sonos, use the app/device default or select **Play Separately** or **Play in Sync**. See [speaker settings](App-Settings-Speakers) to choose the mode and understand its effect on groups.
+4. Choose **continue** to proceed after playback starts, or **wait to finish** to wait for playback and restoration where supported. Connect the error path to a private notification. The optional wait does not make unsupported speakers provide playback feedback.
+
+The action uses the device's Cloud voice and audio settings, accepts SSML and supports BLL coding in Text. The basic Google TTS and Translate devices have their own direct announcement actions. See the [complete card details](Device-Text-to-Speech-Flowcards-Actions-announce-googlecloudtts).
+
+Direct playback does not run the device's **When** cards by default. Enable **Run When cards for speaker announcements** in Pair, Repair or Advanced Settings if you also need a successful announcement to fire its URL or translation trigger. Cloud **Finished** is timed from the generated audio duration and device delay. Do not send the same announcement to a second player Flow as well, or it may play twice.
 
 ### Play on a supported Homey speaker
 

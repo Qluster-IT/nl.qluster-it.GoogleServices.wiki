@@ -5,4 +5,4 @@
 | Card | Purpose |
 | --- | --- |
 | [Url triggered](Device-Text-to-Speech-Flowcards-Triggers-cloudurl-trigger) | Passes the generated speech URL to a Flow. |
-| [Finished](Device-Text-to-Speech-Flowcards-Triggers-finished-trigger) | Scheduled completion event; see the current limitation. |
+| [Finished](Device-Text-to-Speech-Flowcards-Triggers-finished-trigger) | Fires after the generated audio duration and device delay; it is not speaker feedback. |

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 980" role="img" aria-labelledby="title desc">
+  <title id="title">Compare Sonos announcement modes</title>
+  <desc id="desc">Play Separately sends an announcement directly to selected Sonos rooms and leaves groups unchanged. Play in Sync plays compatible selected rooms together and restores their original groups where supported.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #202124; }
+    .title { font-size: 34px; font-weight: 700; }
+    .subtitle { font-size: 22px; fill: #596273; }
+    .head { font-size: 28px; font-weight: 700; }
+    .body { font-size: 23px; }
+    .small { font-size: 20px; }
+  </style>
+  <rect width="700" height="980" fill="#f7f8fa"/>
+  <text class="title" x="40" y="58">Sonos announcement modes</text>
+  <text class="subtitle" x="40" y="95">Illustration - not a Homey screenshot</text>
+
+  <rect x="40" y="135" width="620" height="315" rx="20" fill="#fff" stroke="#8db000" stroke-width="3"/>
+  <rect x="40" y="135" width="620" height="76" rx="18" fill="#eef5d9"/>
+  <text class="head" x="72" y="185">Play Separately</text>
+  <text class="body" x="72" y="255">A native announcement goes to the</text>
+  <text class="body" x="72" y="288">selected rooms and can play over audio.</text>
+  <text class="body" x="72" y="338">Sonos groups stay unchanged.</text>
+  <text class="small" x="72" y="390">Rooms may not start at exactly the same time.</text>
+
+  <rect x="40" y="475" width="620" height="315" rx="20" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <rect x="40" y="475" width="620" height="76" rx="18" fill="#edf1f7"/>
+  <text class="head" x="72" y="525">Play in Sync</text>
+  <text class="body" x="72" y="595">Compatible selected rooms play</text>
+  <text class="body" x="72" y="628">the announcement together.</text>
+  <text class="body" x="72" y="678">The app groups rooms when needed</text>
+  <text class="body" x="72" y="711">and restores the original setup</text>
+  <text class="body" x="72" y="744">where the speakers support it.</text>
+
+  <rect x="40" y="815" width="620" height="105" rx="16" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <text class="small" x="64" y="858">Mode precedence:</text>
+  <text class="small" x="64" y="891">app default &gt; device settings &gt; Flow card</text>
+  <text class="small" x="40" y="960" fill="#596273">Groups with excluded rooms may be left untouched.</text>
+</svg>

@@ -15,6 +15,8 @@ You need a Google Cloud project linked to an active billing account and a dedica
 3. In **APIs & Services → Credentials**, create a dedicated API key. Under **API restrictions**, allow the enabled APIs needed above. Do not use website (HTTP referrer) restrictions: Homey makes server-side requests. If using IP restrictions, allow Homey's public outbound IP, not its local address. See [Google's key guidance](https://developers.google.com/maps/api-security-best-practices).
 4. Open **Apps → Google Services → Settings → Google Maps** in Homey. Enter the key in **Maps API key**. If you only need numeric estimates, turn off both options below. Select **Save settings**.
 
+After saving, use **Test Routes API** to check route estimates. **Test address suggestions (optional)** and **Test route images (optional)** each make a separate sample request; run them only if you enabled and plan to use those APIs. The checks use saved settings and may count toward quota or incur charges.
+
 ## Image options
 
 - **Enable route images** (on by default): allows saved Maps devices to fetch an image when Homey wants to display it after a refresh. Without this option, route estimates still work.

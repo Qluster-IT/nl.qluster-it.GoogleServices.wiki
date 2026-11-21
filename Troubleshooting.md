@@ -4,6 +4,7 @@
 
 - [Voice settings](#voice-list-is-empty-or-voice-does-not-stick)
 - [Speech playback](#speech-url-does-not-play)
+- [Direct speaker announcements](#direct-speaker-announcement-fails-or-stays-in-transitioning)
 - [Speech timing](#speech-timing-or-pauses-are-wrong)
 - [Translation](#translation-or-language-suggestions-fail)
 - [YouTube](#youtube-search-fails)
@@ -24,9 +25,16 @@
 3. Generate a fresh URL: cached cloud audio is lost after app restart or eviction. For Non-Cloud check the player's internet access and the 200-character limit. If **Get URL** conditions succeed but you hear nothing, connect the device URL to a player action yourself; these cards do not fire **Url triggered**.
 4. Test with short plain text. Review Homey notifications and Google's API status if synthesis fails.
 
+## Direct speaker announcement fails or stays in TRANSITIONING
+
+1. Confirm the speaker is reachable on Homey's local network and can fetch audio from Homey. If the Flow uses a default speaker, check that it is selected in Pair or Repair; otherwise choose a speaker in the announcement card.
+2. For a managed UPnP/DLNA speaker, wait while playback is changing. If it remains **TRANSITIONING**, check or restart the renderer before trying again. Google Services fails without replacing the current source; pending queued announcements are skipped.
+3. A Windows Digital Media Renderer may report the end of a clip as paused at zero. Google Services only treats that as completion after it has seen recent near-end playback progress for the same announcement. An ordinary pause, stale progress or a different track is not proof that the announcement finished.
+4. If Sonos playback or group restoration fails, check the room's own topology and playback state before retrying. Do not assume a timed-out detach or a **Play** response proves that the original group and source have been restored. See [speaker settings](App-Settings-Speakers) for mode choices.
+
 ## Speech timing or pauses are wrong
 
-The finish wait uses file duration plus device delay, not actual player feedback; adjust the delay for your player. A newer speech request on the same device replaces the previous timer, which can let the earlier condition continue before its original wait would have ended. Test SSML and prefix/suffix settings with a short message. The current **Finished** trigger may not run due to its filter; use a timed Flow or actual player feedback rather than assuming it fires.
+The **Finished** trigger and **Start saying ... and finish** conditions use file duration plus device delay, not actual player feedback. Adjust the device delay for your player. A newer speech request on the same device replaces its pending timer, which can let the earlier condition continue before its original wait would have ended. Test SSML and prefix/suffix settings with a short message. Prefer actual player feedback when sequencing must reflect playback.
 
 ## Translation or language suggestions fail
 

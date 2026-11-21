@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 980" role="img" aria-labelledby="title desc">
+  <title id="title">How the Maps Leave by time is calculated</title>
+  <desc id="desc">The Maps Leave by time is the arrival deadline minus the latest travel estimate and the departure buffer.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #202124; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 22px; fill: #596273; }
+      .head { font-size: 28px; font-weight: 700; }
+      .operator { font-size: 30px; font-weight: 700; fill: #6b7280; }
+      .small { font-size: 21px; }
+    </style>
+  </defs>
+  <rect width="700" height="980" fill="#f7f8fa"/>
+  <text class="title" x="40" y="58">How Maps calculates Leave by</text>
+  <text class="subtitle" x="40" y="95">Illustration - not a Homey screenshot</text>
+
+  <rect x="40" y="135" width="620" height="130" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <text class="head" x="70" y="185">Arrive by</text>
+  <text class="small" x="70" y="228">Homey's local date and time</text>
+
+  <text class="operator" x="350" y="305" text-anchor="middle">minus</text>
+
+  <rect x="40" y="340" width="620" height="130" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <text class="head" x="70" y="390">Latest travel time</text>
+  <text class="small" x="70" y="433">Last successful route estimate</text>
+
+  <text class="operator" x="350" y="510" text-anchor="middle">minus</text>
+
+  <rect x="40" y="545" width="620" height="130" rx="18" fill="#fff" stroke="#d8dee8" stroke-width="2"/>
+  <text class="head" x="70" y="595">Departure buffer</text>
+  <text class="small" x="70" y="638">Extra minutes</text>
+
+  <text class="operator" x="350" y="715" text-anchor="middle">equals</text>
+
+  <rect x="40" y="750" width="620" height="130" rx="18" fill="#eef5d9" stroke="#8db000" stroke-width="3"/>
+  <text class="head" x="70" y="800">Leave by</text>
+  <text class="small" x="70" y="843">Rounded down to a minute</text>
+
+  <text class="small" x="40" y="925">Uses the latest estimate, not a departure-time forecast.</text>
+  <text class="small" x="40" y="957">Changing the deadline or buffer makes no Google request.</text>
+</svg>

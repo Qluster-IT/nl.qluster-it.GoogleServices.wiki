@@ -31,7 +31,13 @@ Card inputs override the corresponding settings when provided, but the implement
 
 Cloud audio URLs use plain HTTP on your local network. Anyone who can reach the URL can listen while it remains cached; don't expose the port to the internet or use sensitive announcements on untrusted networks. Homey keeps up to 100 recently used recordings in memory; old URLs stop working after eviction or app restart. Matching requests can reuse audio. The duration token is milliseconds and is an estimate based on the generated file, not a confirmation from the speaker. New speech on the same device replaces its pending completion timer.
 
-“Get URL” conditions update the device URL and duration but do not trigger playback. “Start saying … and finish” conditions trigger the URL route and wait for the estimated duration plus delay. This is not player feedback. A new request on the same device can end the earlier wait early. The **Finished** trigger's current listener checks an ID that the trigger does not supply, so don't depend on it firing. If your device is missing its URL or duration readings, try **Repair**. See [the announcement example](Flow-Examples#play-an-announcement).
+“Get URL” conditions update the device URL and duration but do not trigger playback. “Start saying … and finish” conditions trigger the URL route and wait for the estimated duration plus delay. This is not player feedback. A new request on the same device can end the earlier wait early. **Finished** fires after the generated duration plus delay, but does not confirm playback. If your device is missing its URL or duration readings, try **Repair**. See [the announcement example](Flow-Examples#play-an-announcement).
+
+## Direct speaker announcements
+
+Use **Announce text on a speaker** to generate and play speech directly on Google Cast, Sonos or a compatible UPnP/DLNA speaker. It uses this device's Cloud voice and audio settings; no separate player URL action is needed. Choose a speaker or saved group in the card, or leave **Speaker** empty to use the device default. The optional card settings control speaker volume, the Sonos mode and whether the Flow continues immediately or waits for playback and restoration where supported.
+
+The device setting **Run When cards for speaker announcements** is off by default. When enabled, successful direct playback can also run the URL trigger and **Finished**. **Finished** is timed from the generated audio duration and device delay, not actual speaker feedback. A playback or restoration failure does not count as a successful announcement. See [speaker settings](App-Settings-Speakers) and the [direct announcement card](Device-Text-to-Speech-Flowcards-Actions-announce-googlecloudtts).
 
 For a chime followed by speech, and for spacing out sentences, see [Play a sound before speech](Flow-Examples#play-a-sound-before-speech). Independent requests are not automatically queued.
 

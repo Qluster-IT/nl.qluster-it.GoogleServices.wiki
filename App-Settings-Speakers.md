@@ -4,6 +4,10 @@
 
 Open **Apps → Google Services → Settings → Speakers** to set the default Sonos announcement mode and create speaker groups. These choices do not change a speaker's permanent Homey or Sonos grouping.
 
+![Live Homey screenshot of the Google Services Speakers settings](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/speakers-settings-live.png)
+
+*Live HP2023 capture: the Speakers tab contains the app-wide Sonos mode and saved speaker-group controls.*
+
 ![Illustration of creating and reusing a saved speaker group](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/saved-speaker-groups.svg)
 
 *Illustration, not a Homey screenshot: create a named group once, then choose it in a Flow or as a device default.*

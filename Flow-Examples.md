@@ -30,9 +30,9 @@ This follows the app author's [announcement tutorial](https://community.homey.ap
 
 For Google Cast, Sonos or a compatible UPnP/DLNA speaker, you can have Google Services play directly instead of passing a speech URL to a separate player.
 
-![Illustration of a direct Cloud Text-to-Speech speaker announcement](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/direct-speaker-announcement.svg)
+![Live Homey Flow editor screenshot of Cloud Text-to-Speech announcing on All speakers](images/direct-speaker-announcement-live.png)
 
-*Illustration, not a Homey screenshot: a Cloud Text-to-Speech action sends speech to the selected speakers and can wait for playback to finish.*
+*Live HP2023 capture: direct playback can announce on All speakers, with volume and Sonos controls in the card.*
 
 1. Add a **Text-to-Speech** device and finish [Cloud Text-to-Speech setup](Getting-Started#google-cloud-setup). In Pair or Repair, select a default speaker if you want the device to use one.
 2. In an Advanced Flow, connect **Start** to **Announce text on a speaker**. Enter `Dinner is ready.` Choose a speaker, saved group or **All speakers** in the picker. If you leave **Speaker** empty, the device default is used.
@@ -61,13 +61,17 @@ Use [Music Url Converter](App-Music-Url-Converter) only on Homey models with sup
 
 For two spoken messages with an enabled trigger-based player Flow, use two **Start saying Text and finish** conditions chained from the first condition's true path to the next, with Text `Dinner is ready.` and `Please come to the table.` The conditions wait for the generated duration plus the device's delay, not for feedback from the speaker. Another speech request to the same device can replace the pending timer. See the [Advanced Triggers discussion](https://community.homey.app/t/65651/163) and [optional sequencing](App-Advanced-Triggers); Google Services does not queue independent requests.
 
-![Google Services Flow card example: Play a sound before speech](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/two-speech-conditions-browser.png)
+![Live Homey Flow editor screenshot of two Cloud Text-to-Speech conditions](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/cloud-tts-sequencing-live.png)
+
+*Live HP2023 capture: two speech conditions with example text for a sequential announcement.*
 
 ## Translate a message
 
 **Before you start:** configure the Cloud Translation JSON and project ID, and add [Google Translate](Device-Google-Translate).
 
-![Google Services Flow card example: Device settings and results](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow-browser.png)
+![Live Homey Flow editor screenshot of a Google Translate card set to translate English into Dutch](images/translate-card-live.png)
+
+*Live HP2023 capture: a translation action with its source and target languages.*
 
 1. Connect **Start** to [Translate (with tokens)](Device-Google-Translate-Flowcards-Actions-action-translate-af-oc). Enter `Hello`, choose **English** (`en`) under **Source Language** and **Dutch** (`nl`) under **Target Language**.
 2. Connect the success path to a notification. Insert **Translation** in the message. Connect the error path to a separate translation failure message.
@@ -77,7 +81,9 @@ For two spoken messages with an enabled trigger-based player Flow, use two **Sta
 
 **Before you start:** enable YouTube Data API v3, save a [YouTube API key](App-Settings#google-api-key-for-youtube) and add [YouTube](Device-YouTube).
 
-![Google Services Flow card example: Setup and behavior](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/youtube-flow-browser.png)
+![Live Homey Flow editor screenshot of a YouTube search card](images/youtube-search-live.png)
+
+*Live HP2023 capture: a YouTube search action with an example query.*
 
 1. Connect **Start** to [Search within YouTube (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af). Enter `Homey smart home`.
 2. Connect success to a notification with **YouTube link** in its message. Add a separate error notification for no result, invalid key or quota issues.

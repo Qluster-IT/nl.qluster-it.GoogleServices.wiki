@@ -6,6 +6,10 @@ In Homey, open **Apps → Google Services → Settings**. These settings apply t
 
 ![The actual Save settings button in Google Services](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/save-settings-browser.png)
 
+## Free usage and billing
+
+Expand **View allowances by service** to see Google's published allowance notes for basic Google TTS, Cloud Text-to-Speech, Translation, YouTube search and Maps. These notes are not a balance or spending cap; costs depend on the service, voice, billing plan, region and total project usage. Allowances and prices can change, so check the linked [current Google pricing and quota information](Getting-Started#google-cloud-setup) and monitor your Cloud project. Some APIs require a billing account, but linking one does not itself mean you will be charged.
+
 ## Google Cloud Service Account JSON
 
 For cloud speech and translation, paste the **entire JSON key file**, not its filename or project ID. The field starts empty. Leave it empty if you do not use these features. Clearing it and saving removes the configured credentials. Keep the key private. [Create a service account and key](Getting-Started#google-cloud-setup).

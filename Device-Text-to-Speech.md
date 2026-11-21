@@ -12,6 +12,10 @@ Make speech with Google Cloud voices. The app creates an audio file and supplies
 
 Complete [cloud speech setup](Getting-Started#google-cloud-setup), save the JSON and choose a default voice in [App settings](App-Settings). Add **Text-to-Speech** in Homey. Your player must accept the chosen audio format and reach Homey's local address on TCP port 47333.
 
+![Live Homey Flow editor screenshot of a Cloud Text-to-Speech action](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/cloud-tts-card-live.png)
+
+*Live HP2023 capture: the device's basic Cloud Text-to-Speech action with an example announcement.*
+
 ## Device settings
 
 | Setting | Meaning and default |
@@ -43,7 +47,9 @@ For a chime followed by speech, and for spacing out sentences, see [Play a sound
 
 ## SSML example
 
-![Google Services Flow card example: SSML example](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/ssml-browser.png)
+![Live Homey Flow editor screenshot of a Cloud Text-to-Speech card containing SSML](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/cloud-tts-ssml-live.png)
+
+*Live HP2023 capture: the Text input contains SSML markup for a short pause between phrases.*
 
 Google accepts supported [SSML](https://cloud.google.com/text-to-speech/docs/ssml), for example:
 

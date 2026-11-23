@@ -42,6 +42,10 @@ The app default starts at **Play in Sync**. A speech device's **Advanced Setting
 3. Optionally set a **Volume adjustment** and **Maximum volume** for each member. These apply only when the Flow sets a speaker volume. The adjustment adds or subtracts percentage points, then the result is limited to zero and that speaker's maximum.
 4. Select **Save group**. The group is then available in announcement-card pickers and as a device's default speaker.
 
+![Live Homey screenshot of per-speaker volume adjustment and maximum controls in a saved group; speaker names are redacted](images/speakers-group-volume-live.png)
+
+*Live HP2023 capture: each selected speaker has its own adjustment and maximum volume; speaker labels are covered for privacy.*
+
 Use **Refresh speakers** to request a new discovery scan. Pair, Repair and Saved groups can show the last discovered devices while a background scan runs. Flow pickers use a recent scan or wait for discovery before returning results.
 
 Reserve fixed IP addresses for Sonos speakers in your router when possible. This can let **Play Separately** reuse a known address and start faster. It does not change or guarantee network discovery.

@@ -50,6 +50,10 @@ Reserve fixed IP addresses for Sonos speakers in your router when possible. This
 
 For announcements, Google Services can wake a selected compatible Samsung TV and, when safe, switch it off afterwards. This is off by default and does not apply to music or other playback.
 
+![Live Homey screenshot of the Automatic TV power panel and its All speakers option](images/speakers-automatic-tv-power-live.png)
+
+*Live HP2023 capture: the panel shows the announcement-only control and All speakers option; TV names are covered for privacy.*
+
 1. Switch the TV on, open **Apps → Google Services → Settings → Speakers**, and find **Automatic TV power**. If it is not listed, use **Refresh speakers**.
 2. Select the TV. If it asks, allow Google Services to connect. The app saves the network information needed to wake it.
 3. For an individual TV, selecting it here enables automatic power for announcements directed to it. To include selected TVs in **All speakers**, also enable **Also for "All speakers"**. The two All speakers choices that exclude TVs do not switch TVs on.

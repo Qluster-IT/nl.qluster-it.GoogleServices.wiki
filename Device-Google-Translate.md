@@ -20,7 +20,9 @@ Enable **Run When cards for speaker announcements** in this device's settings if
 
 For a reproducible translation see [Flow examples](Flow-Examples#translate-a-message). Text sent to Google may be billed; don't send private information unless appropriate.
 
-![Google Services Flow card example: Device settings and results](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/translation-flow-browser.png)
+![Live Homey screenshot of the complete Google Translate card showing its text and language choices](images/translate-flow-live.png)
+
+*Live HP2023 capture: the unobstructed card shows an English-to-Dutch translation example.*
 
 ## Flow cards
 

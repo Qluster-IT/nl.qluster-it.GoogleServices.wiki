@@ -30,9 +30,9 @@ This follows the app author's [announcement tutorial](https://community.homey.ap
 
 For Google Cast, Sonos or a compatible UPnP/DLNA speaker, you can have Google Services play directly instead of passing a speech URL to a separate player.
 
-![Live Homey Flow editor screenshot of Cloud Text-to-Speech announcing on All speakers](images/direct-speaker-announcement-live.png)
+![Live Homey screenshot of the complete Cloud Text-to-Speech announcement card showing All speakers, volume, Sonos mode, and continuation](images/speaker-direct-flow-live.png)
 
-*Live HP2023 capture: direct playback can announce on All speakers, with volume and Sonos controls in the card.*
+*Live HP2023 capture: the unobstructed announcement card shows the target, speaker-volume input, Sonos mode, and continuation choice.*
 
 1. Add a **Text-to-Speech** device and finish [Cloud Text-to-Speech setup](Getting-Started#google-cloud-setup). In Pair or Repair, select a default speaker if you want the device to use one.
 2. In an Advanced Flow, connect **Start** to **Announce text on a speaker**. Enter `Dinner is ready.` Choose a speaker, saved group or **All speakers** in the picker. If you leave **Speaker** empty, the device default is used.
@@ -69,23 +69,23 @@ For two spoken messages with an enabled trigger-based player Flow, use two **Sta
 
 **Before you start:** configure the Cloud Translation JSON and project ID, and add [Google Translate](Device-Google-Translate).
 
-![Live Homey Flow editor screenshot of a Google Translate card set to translate English into Dutch](images/translate-card-live.png)
+![Live Homey screenshot of the complete Google Translate card set from English into Dutch](images/translate-flow-live.png)
 
-*Live HP2023 capture: a translation action with its source and target languages.*
+*Live HP2023 capture: the unobstructed translation card shows the example text and source and target languages.*
 
-1. Connect **Start** to [Translate (with tokens)](Device-Google-Translate-Flowcards-Actions-action-translate-af-oc). Enter `Hello`, choose **English** (`en`) under **Source Language** and **Dutch** (`nl`) under **Target Language**.
+1. Connect **Start** to [Translate (with tokens)](Device-Google-Translate-Flowcards-Actions-action-translate-af-oc). Enter `The washing machine is ready.`, choose **English** (`en`) under **Source Language** and **Dutch** (`nl`) under **Target Language**.
 2. Connect the success path to a notification. Insert **Translation** in the message. Connect the error path to a separate translation failure message.
-3. Save and run. Expect a Dutch translation, typically “Hallo”. If suggestions are empty, check [translation troubleshooting](Troubleshooting#translation-or-language-suggestions-fail).
+3. Save and run. Expect a Dutch translation; the exact wording can vary. If suggestions are empty, check [translation troubleshooting](Troubleshooting#translation-or-language-suggestions-fail).
 
 ## Search YouTube
 
 **Before you start:** enable YouTube Data API v3, save a [YouTube API key](App-Settings#google-api-key-for-youtube) and add [YouTube](Device-YouTube).
 
-![Live Homey Flow editor screenshot of a YouTube search card](images/youtube-search-live.png)
+![Live Homey screenshot of the complete YouTube search card with a safe example query](images/youtube-flow-live.png)
 
-*Live HP2023 capture: a YouTube search action with an example query.*
+*Live HP2023 capture: the unobstructed search card shows the example query.*
 
-1. Connect **Start** to [Search within YouTube (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af). Enter `Homey smart home`.
+1. Connect **Start** to [Search within YouTube (with tokens)](Device-YouTube-Flowcards-Actions-youtube-search-af). Enter `relaxing piano music`.
 2. Connect success to a notification with **YouTube link** in its message. Add a separate error notification for no result, invalid key or quota issues.
 3. Save and run. Expect a link to the first video in this search; results vary. The action also fires **YouTube triggered**. Use one result path per notification to avoid duplicates.
 

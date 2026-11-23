@@ -10,10 +10,12 @@ Start with [Google Maps setup](App-Settings-Maps). These examples use public loc
 
 ## Look up a route once
 
-![Google Services Flow card example: Look up a route once](https://raw.githubusercontent.com/wiki/Qluster-IT/nl.qluster-it.GoogleServices/images/maps-one-off-browser.png)
+![Live Homey screenshot of the complete Google Maps route card with public coordinates and Car with traffic selected](images/maps-one-off-route-live.png)
+
+*Live HP2023 capture: the unobstructed route card shows two example coordinates and the Car (with traffic) mode.*
 
 1. [Add a Maps device](Device-Maps#add-a-saved-route) if you don't already have one. Connect **Start** to its **Calculate a one-off Google Maps route** action. It ignores the saved trip.
-2. Set **From** to `52.3780, 4.9008` and **To** to `52.3600, 4.8852` (public coordinates in Amsterdam). Choose the typed entry for each. Set **Mode** to **Foot**.
+2. Set **From** to `52.0907,5.1214` and **To** to `52.0800,5.1100` (public example coordinates in Utrecht). Choose the typed entry for each. Set **Mode** to **Car (with traffic)**.
 3. Connect the action's success path to a Homey notification action. In its message, insert **Travel time (min)** followed by ` min, ` and **Distance (km)** followed by ` km`. Optionally add **Open in Google Maps** if you want to open directions.
 4. Connect the action's error path to a separate notification, such as `Maps estimate failed; check the key and route.` Save and run.
 
